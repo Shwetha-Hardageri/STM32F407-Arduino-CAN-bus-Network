@@ -36,11 +36,9 @@ STM32CubeIDE: the SWV console shows the frame log (`F,...` lines) and the 500 ms
 
 Arduino IDE: the Uno sketch and its serial status line (`100 ok`, `200 ok`, `555 sent`, `fail=0`, `TEC=0 REC=0`).
 
-**Demo video:** 
+**Demo video:** LED and fan commands working over the CAN bus.
 
 https://github.com/user-attachments/assets/a9c1f64e-b135-4e93-a8ca-45a1d2906c10
-
- shows the LED and fan commands working over the CAN bus.
 
 ---
 
