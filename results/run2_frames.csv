@@ -1,0 +1,2023 @@
+t_ms,dir,id,dlc,data,signal,value,info
+111,R,0x100,3,47fe74,throttle,27.8,ok cnt=254
+136,R,0x200,2,00d2,temperature,21.0,ok
+161,R,0x100,3,47ff69,throttle,27.8,ok cnt=255
+171,R,0x555,1,a5,noise,a5,ok
+212,R,0x100,3,4700ad,throttle,27.8,ok cnt=0
+236,R,0x200,2,00d3,temperature,21.1,ok
+262,R,0x100,3,4701b0,throttle,27.8,ok cnt=1
+272,R,0x555,1,a5,noise,a5,ok
+313,R,0x100,3,470297,throttle,27.8,ok cnt=2
+337,R,0x200,2,00d4,temperature,21.2,ok
+363,R,0x100,3,47038a,throttle,27.8,ok cnt=3
+371,R,0x555,1,a5,noise,a5,ok
+411,R,0x100,3,4704d9,throttle,27.8,ok cnt=4
+436,R,0x200,2,00d5,temperature,21.3,ok
+461,R,0x100,3,4705c4,throttle,27.8,ok cnt=5
+470,R,0x555,1,a5,noise,a5,ok
+512,R,0x100,3,4706e3,throttle,27.8,ok cnt=6
+536,R,0x200,2,00d6,temperature,21.4,ok
+562,R,0x100,3,4707fe,throttle,27.8,ok cnt=7
+572,R,0x555,1,a5,noise,a5,ok
+612,R,0x100,3,470845,throttle,27.8,ok cnt=8
+636,R,0x200,2,00d7,temperature,21.5,ok
+661,R,0x100,3,470958,throttle,27.8,ok cnt=9
+671,R,0x555,1,a5,noise,a5,ok
+711,R,0x100,3,470a7f,throttle,27.8,ok cnt=10
+736,R,0x200,2,00d8,temperature,21.6,ok
+761,R,0x100,3,470b62,throttle,27.8,ok cnt=11
+771,R,0x555,1,a5,noise,a5,ok
+812,R,0x100,3,470c31,throttle,27.8,ok cnt=12
+836,R,0x200,2,00d9,temperature,21.7,ok
+862,R,0x100,3,470d2c,throttle,27.8,ok cnt=13
+872,R,0x555,1,a5,noise,a5,ok
+912,R,0x100,3,470e0b,throttle,27.8,ok cnt=14
+936,R,0x200,2,00da,temperature,21.8,ok
+961,R,0x100,3,470f16,throttle,27.8,ok cnt=15
+971,R,0x555,1,a5,noise,a5,ok
+1012,R,0x100,3,471060,throttle,27.8,ok cnt=16
+1038,R,0x200,2,00db,temperature,21.9,ok
+1063,R,0x100,3,47117d,throttle,27.8,ok cnt=17
+1072,R,0x555,1,a5,noise,a5,ok
+1112,R,0x100,3,47125a,throttle,27.8,ok cnt=18
+1136,R,0x200,2,00dc,temperature,22.0,ok
+1162,R,0x100,3,471347,throttle,27.8,ok cnt=19
+1171,R,0x555,1,a5,noise,a5,ok
+1212,R,0x100,3,471414,throttle,27.8,ok cnt=20
+1236,R,0x200,2,00dd,temperature,22.1,ok
+1261,R,0x100,3,471509,throttle,27.8,ok cnt=21
+1270,R,0x555,1,a5,noise,a5,ok
+1312,R,0x100,3,47162e,throttle,27.8,ok cnt=22
+1337,R,0x200,2,00de,temperature,22.2,ok
+1362,R,0x100,3,471733,throttle,27.8,ok cnt=23
+1372,R,0x555,1,a5,noise,a5,ok
+1412,R,0x100,3,471888,throttle,27.8,ok cnt=24
+1436,R,0x200,2,00df,temperature,22.3,ok
+1462,R,0x100,3,471995,throttle,27.8,ok cnt=25
+1471,R,0x555,1,a5,noise,a5,ok
+1512,R,0x100,3,471ab2,throttle,27.8,ok cnt=26
+1536,R,0x200,2,00e0,temperature,22.4,ok
+1561,R,0x100,3,471baf,throttle,27.8,ok cnt=27
+1571,R,0x555,1,a5,noise,a5,ok
+1613,R,0x100,3,471cfc,throttle,27.8,ok cnt=28
+1638,R,0x200,2,00e1,temperature,22.5,ok
+1663,R,0x100,3,471de1,throttle,27.8,ok cnt=29
+1672,R,0x555,1,a5,noise,a5,ok
+1712,R,0x100,3,471ec6,throttle,27.8,ok cnt=30
+1736,R,0x200,2,00e2,temperature,22.6,ok
+1762,R,0x100,3,471fdb,throttle,27.8,ok cnt=31
+1770,R,0x555,1,a5,noise,a5,ok
+1811,R,0x100,3,47202a,throttle,27.8,ok cnt=32
+1836,R,0x200,2,00e3,temperature,22.7,ok
+1861,R,0x100,3,472137,throttle,27.8,ok cnt=33
+1871,R,0x555,1,a5,noise,a5,ok
+1912,R,0x100,3,472210,throttle,27.8,ok cnt=34
+1937,R,0x200,2,00e4,temperature,22.8,ok
+1962,R,0x100,3,47230d,throttle,27.8,ok cnt=35
+1972,R,0x555,1,a5,noise,a5,ok
+2012,R,0x100,3,47245e,throttle,27.8,ok cnt=36
+2036,R,0x200,2,00e5,temperature,22.9,ok
+2062,R,0x100,3,472543,throttle,27.8,ok cnt=37
+2071,R,0x555,1,a5,noise,a5,ok
+2111,R,0x100,3,472664,throttle,27.8,ok cnt=38
+2137,R,0x200,2,00e6,temperature,23.0,ok
+2161,R,0x100,3,472779,throttle,27.8,ok cnt=39
+2171,R,0x555,1,a5,noise,a5,ok
+2212,R,0x100,3,4728c2,throttle,27.8,ok cnt=40
+2237,R,0x200,2,00e7,temperature,23.1,ok
+2262,R,0x100,3,4729df,throttle,27.8,ok cnt=41
+2271,R,0x555,1,a5,noise,a5,ok
+2312,R,0x100,3,472af8,throttle,27.8,ok cnt=42
+2336,R,0x200,2,00e8,temperature,23.2,ok
+2362,R,0x100,3,472be5,throttle,27.8,ok cnt=43
+2371,R,0x555,1,a5,noise,a5,ok
+2411,R,0x100,3,472cb6,throttle,27.8,ok cnt=44
+2436,R,0x200,2,00e9,temperature,23.3,ok
+2461,R,0x100,3,472dab,throttle,27.8,ok cnt=45
+2471,R,0x555,1,a5,noise,a5,ok
+2512,R,0x100,3,472e8c,throttle,27.8,ok cnt=46
+2536,R,0x200,2,00ea,temperature,23.4,ok
+2562,R,0x100,3,472f91,throttle,27.8,ok cnt=47
+2572,R,0x555,1,a5,noise,a5,ok
+2612,R,0x100,3,4730e7,throttle,27.8,ok cnt=48
+2636,R,0x200,2,00eb,temperature,23.5,ok
+2662,R,0x100,3,4731fa,throttle,27.8,ok cnt=49
+2671,R,0x555,1,a5,noise,a5,ok
+2711,R,0x100,3,4732dd,throttle,27.8,ok cnt=50
+2737,R,0x200,2,00ec,temperature,23.6,ok
+2762,R,0x100,3,4733c0,throttle,27.8,ok cnt=51
+2771,R,0x555,1,a5,noise,a5,ok
+2812,R,0x100,3,473493,throttle,27.8,ok cnt=52
+2836,R,0x200,2,00ed,temperature,23.7,ok
+2862,R,0x100,3,47358e,throttle,27.8,ok cnt=53
+2871,R,0x555,1,a5,noise,a5,ok
+2912,R,0x100,3,4736a9,throttle,27.8,ok cnt=54
+2936,R,0x200,2,00ee,temperature,23.8,ok
+2961,R,0x100,3,4737b4,throttle,27.8,ok cnt=55
+2970,R,0x555,1,a5,noise,a5,ok
+3011,R,0x100,3,47380f,throttle,27.8,ok cnt=56
+3036,R,0x200,2,00ef,temperature,23.9,ok
+3061,R,0x100,3,473912,throttle,27.8,ok cnt=57
+3071,R,0x555,1,a5,noise,a5,ok
+3112,R,0x100,3,473a35,throttle,27.8,ok cnt=58
+3136,R,0x200,2,00f0,temperature,24.0,ok
+3162,R,0x100,3,473b28,throttle,27.8,ok cnt=59
+3172,R,0x555,1,a5,noise,a5,ok
+3212,R,0x100,3,473c7b,throttle,27.8,ok cnt=60
+3236,R,0x200,2,00f1,temperature,24.1,ok
+3261,R,0x100,3,473d66,throttle,27.8,ok cnt=61
+3271,R,0x555,1,a5,noise,a5,ok
+3312,R,0x100,3,473e41,throttle,27.8,ok cnt=62
+3337,R,0x200,2,00f2,temperature,24.2,ok
+3362,R,0x100,3,473f5c,throttle,27.8,ok cnt=63
+3372,R,0x555,1,a5,noise,a5,ok
+3413,R,0x100,3,4740be,throttle,27.8,ok cnt=64
+3437,R,0x200,2,00f3,temperature,24.3,ok
+3463,R,0x100,3,4741a3,throttle,27.8,ok cnt=65
+3471,R,0x555,1,a5,noise,a5,ok
+3512,R,0x100,3,474284,throttle,27.8,ok cnt=66
+3536,R,0x200,2,00f4,temperature,24.4,ok
+3561,R,0x100,3,474399,throttle,27.8,ok cnt=67
+3570,R,0x555,1,a5,noise,a5,ok
+3612,R,0x100,3,4744ca,throttle,27.8,ok cnt=68
+3637,R,0x200,2,00f5,temperature,24.5,ok
+3662,R,0x100,3,4745d7,throttle,27.8,ok cnt=69
+3672,R,0x555,1,a5,noise,a5,ok
+3712,R,0x100,3,4746f0,throttle,27.8,ok cnt=70
+3736,R,0x200,2,00f6,temperature,24.6,ok
+3762,R,0x100,3,4747ed,throttle,27.8,ok cnt=71
+3771,R,0x555,1,a5,noise,a5,ok
+3812,R,0x100,3,474856,throttle,27.8,ok cnt=72
+3836,R,0x200,2,00f7,temperature,24.7,ok
+3861,R,0x100,3,47494b,throttle,27.8,ok cnt=73
+3871,R,0x555,1,a5,noise,a5,ok
+3912,R,0x100,3,474a6c,throttle,27.8,ok cnt=74
+3937,R,0x200,2,00f8,temperature,24.8,ok
+3962,R,0x100,3,474b71,throttle,27.8,ok cnt=75
+3971,R,0x555,1,a5,noise,a5,ok
+4012,R,0x100,3,474c22,throttle,27.8,ok cnt=76
+4036,R,0x200,2,00f9,temperature,24.9,ok
+4062,R,0x100,3,474d3f,throttle,27.8,ok cnt=77
+4070,R,0x555,1,a5,noise,a5,ok
+4111,R,0x100,3,474e18,throttle,27.8,ok cnt=78
+4136,R,0x200,2,00fa,temperature,25.0,ok
+4161,R,0x100,3,474f05,throttle,27.8,ok cnt=79
+4171,R,0x555,1,a5,noise,a5,ok
+4212,R,0x100,3,475073,throttle,27.8,ok cnt=80
+4237,R,0x200,2,00fb,temperature,25.1,ok
+4262,R,0x100,3,47516e,throttle,27.8,ok cnt=81
+4272,R,0x555,1,a5,noise,a5,ok
+4312,R,0x100,3,475249,throttle,27.8,ok cnt=82
+4336,R,0x200,2,00fc,temperature,25.2,ok
+4362,R,0x100,3,475354,throttle,27.8,ok cnt=83
+4371,R,0x555,1,a5,noise,a5,ok
+4411,R,0x100,3,475407,throttle,27.8,ok cnt=84
+4437,R,0x200,2,00fd,temperature,25.3,ok
+4462,R,0x100,3,47551a,throttle,27.8,ok cnt=85
+4471,R,0x555,1,a5,noise,a5,ok
+4512,R,0x100,3,47563d,throttle,27.8,ok cnt=86
+4537,R,0x200,2,00fe,temperature,25.4,ok
+4562,R,0x100,3,475720,throttle,27.8,ok cnt=87
+4571,R,0x555,1,a5,noise,a5,ok
+4612,R,0x100,3,47589b,throttle,27.8,ok cnt=88
+4636,R,0x200,2,00ff,temperature,25.5,ok
+4662,R,0x100,3,475986,throttle,27.8,ok cnt=89
+4671,R,0x555,1,a5,noise,a5,ok
+4711,R,0x100,3,475aa1,throttle,27.8,ok cnt=90
+4736,R,0x200,2,0100,temperature,25.6,ok
+4761,R,0x100,3,475bbc,throttle,27.8,ok cnt=91
+4771,R,0x555,1,a5,noise,a5,ok
+4812,R,0x100,3,475cef,throttle,27.8,ok cnt=92
+4836,R,0x200,2,0101,temperature,25.7,ok
+4862,R,0x100,3,475df2,throttle,27.8,ok cnt=93
+4872,R,0x555,1,a5,noise,a5,ok
+4913,R,0x100,3,475ed5,throttle,27.8,ok cnt=94
+4937,R,0x200,2,0102,temperature,25.8,ok
+4963,R,0x100,3,475fc8,throttle,27.8,ok cnt=95
+4971,R,0x555,1,a5,noise,a5,ok
+5011,R,0x100,3,476039,throttle,27.8,ok cnt=96
+5036,R,0x200,2,0103,temperature,25.9,ok
+5061,R,0x100,3,476124,throttle,27.8,ok cnt=97
+5070,R,0x555,1,a5,noise,a5,ok
+5112,R,0x100,3,476203,throttle,27.8,ok cnt=98
+5136,R,0x200,2,0104,temperature,26.0,ok
+5162,R,0x100,3,47631e,throttle,27.8,ok cnt=99
+5172,R,0x555,1,a5,noise,a5,ok
+5212,R,0x100,3,47644d,throttle,27.8,ok cnt=100
+5236,R,0x200,2,0105,temperature,26.1,ok
+5261,R,0x100,3,476550,throttle,27.8,ok cnt=101
+5271,R,0x555,1,a5,noise,a5,ok
+5311,R,0x100,3,476677,throttle,27.8,ok cnt=102
+5336,R,0x200,2,0106,temperature,26.2,ok
+5361,R,0x100,3,47676a,throttle,27.8,ok cnt=103
+5371,R,0x555,1,a5,noise,a5,ok
+5412,R,0x100,3,4768d1,throttle,27.8,ok cnt=104
+5437,R,0x200,2,0107,temperature,26.3,ok
+5463,R,0x100,3,4769cc,throttle,27.8,ok cnt=105
+5472,R,0x555,1,a5,noise,a5,ok
+5512,R,0x100,3,476aeb,throttle,27.8,ok cnt=106
+5536,R,0x200,2,0108,temperature,26.4,ok
+5561,R,0x100,3,476bf6,throttle,27.8,ok cnt=107
+5570,R,0x555,1,a5,noise,a5,ok
+5612,R,0x100,3,476ca5,throttle,27.8,ok cnt=108
+5637,R,0x200,2,0109,temperature,26.5,ok
+5662,R,0x100,3,476db8,throttle,27.8,ok cnt=109
+5672,R,0x555,1,a5,noise,a5,ok
+5712,R,0x100,3,476e9f,throttle,27.8,ok cnt=110
+5736,R,0x200,2,010a,temperature,26.6,ok
+5762,R,0x100,3,476f82,throttle,27.8,ok cnt=111
+5772,R,0x555,1,a5,noise,a5,ok
+5812,R,0x100,3,4770f4,throttle,27.8,ok cnt=112
+5836,R,0x200,2,010b,temperature,26.7,ok
+5861,R,0x100,3,4771e9,throttle,27.8,ok cnt=113
+5871,R,0x555,1,a5,noise,a5,ok
+5912,R,0x100,3,4772ce,throttle,27.8,ok cnt=114
+5937,R,0x200,2,010c,temperature,26.8,ok
+5962,R,0x100,3,4773d3,throttle,27.8,ok cnt=115
+5972,R,0x555,1,a5,noise,a5,ok
+6013,R,0x100,3,477480,throttle,27.8,ok cnt=116
+6037,R,0x200,2,010d,temperature,26.9,ok
+6063,R,0x100,3,47759d,throttle,27.8,ok cnt=117
+6071,R,0x555,1,a5,noise,a5,ok
+6112,R,0x100,3,4776ba,throttle,27.8,ok cnt=118
+6136,R,0x200,2,010e,temperature,27.0,ok
+6161,R,0x100,3,4777a7,throttle,27.8,ok cnt=119
+6170,R,0x555,1,a5,noise,a5,ok
+6212,R,0x100,3,47781c,throttle,27.8,ok cnt=120
+6237,R,0x200,2,010f,temperature,27.1,ok
+6262,R,0x100,3,477901,throttle,27.8,ok cnt=121
+6271,R,0x555,1,a5,noise,a5,ok
+6312,R,0x100,3,477a26,throttle,27.8,ok cnt=122
+6336,R,0x200,2,0110,temperature,27.2,ok
+6362,R,0x100,3,477b3b,throttle,27.8,ok cnt=123
+6371,R,0x555,1,a5,noise,a5,ok
+6411,R,0x100,3,477c68,throttle,27.8,ok cnt=124
+6436,R,0x200,2,0111,temperature,27.3,ok
+6461,R,0x100,3,477d75,throttle,27.8,ok cnt=125
+6471,R,0x555,1,a5,noise,a5,ok
+6512,R,0x100,3,477e52,throttle,27.8,ok cnt=126
+6538,R,0x200,2,0112,temperature,27.4,ok
+6563,R,0x100,3,477f4f,throttle,27.8,ok cnt=127
+6572,R,0x555,1,a5,noise,a5,ok
+6612,R,0x100,3,47808b,throttle,27.8,ok cnt=128
+6645,R,0x200,2,0113,temperature,27.5,ok
+6662,R,0x100,3,478196,throttle,27.8,ok cnt=129
+6670,R,0x555,1,a5,noise,a5,ok
+6711,R,0x100,3,4782b1,throttle,27.8,ok cnt=130
+6736,R,0x200,2,0114,temperature,27.6,ok
+6761,R,0x100,3,4783ac,throttle,27.8,ok cnt=131
+6770,R,0x555,1,a5,noise,a5,ok
+6812,R,0x100,3,4784ff,throttle,27.8,ok cnt=132
+6837,R,0x200,2,0115,temperature,27.7,ok
+6862,R,0x100,3,4785e2,throttle,27.8,ok cnt=133
+6872,R,0x555,1,a5,noise,a5,ok
+6912,R,0x100,3,4786c5,throttle,27.8,ok cnt=134
+6936,R,0x200,2,0116,temperature,27.8,ok
+6962,R,0x100,3,4787d8,throttle,27.8,ok cnt=135
+6971,R,0x555,1,a5,noise,a5,ok
+7011,R,0x100,3,478863,throttle,27.8,ok cnt=136
+7037,R,0x200,2,0117,temperature,27.9,ok
+7062,R,0x100,3,47897e,throttle,27.8,ok cnt=137
+7071,R,0x555,1,a5,noise,a5,ok
+7112,R,0x100,3,478a59,throttle,27.8,ok cnt=138
+7145,R,0x200,2,0118,temperature,28.0,ok
+7162,R,0x100,3,478b44,throttle,27.8,ok cnt=139
+7171,R,0x555,1,a5,noise,a5,ok
+7212,R,0x100,3,478c17,throttle,27.8,ok cnt=140
+7236,R,0x200,2,0119,temperature,28.1,ok
+7262,R,0x100,3,478d0a,throttle,27.8,ok cnt=141
+7271,R,0x555,1,a5,noise,a5,ok
+7311,R,0x100,3,478e2d,throttle,27.8,ok cnt=142
+7336,R,0x200,2,011a,temperature,28.2,ok
+7361,R,0x100,3,478f30,throttle,27.8,ok cnt=143
+7371,R,0x555,1,a5,noise,a5,ok
+7412,R,0x100,3,479046,throttle,27.8,ok cnt=144
+7436,R,0x200,2,011b,temperature,28.3,ok
+7462,R,0x100,3,47915b,throttle,27.8,ok cnt=145
+7472,R,0x555,1,a5,noise,a5,ok
+7512,R,0x100,3,47927c,throttle,27.8,ok cnt=146
+7536,R,0x200,2,011c,temperature,28.4,ok
+7562,R,0x100,3,479361,throttle,27.8,ok cnt=147
+7570,R,0x555,1,a5,noise,a5,ok
+7611,R,0x100,3,479432,throttle,27.8,ok cnt=148
+7645,R,0x200,2,011d,temperature,28.5,ok
+7661,R,0x100,3,47952f,throttle,27.8,ok cnt=149
+7671,R,0x555,1,a5,noise,a5,ok
+7712,R,0x100,3,479608,throttle,27.8,ok cnt=150
+7736,R,0x200,2,011e,temperature,28.6,ok
+7762,R,0x100,3,479715,throttle,27.8,ok cnt=151
+7772,R,0x555,1,a5,noise,a5,ok
+7812,R,0x100,3,4798ae,throttle,27.8,ok cnt=152
+7836,R,0x200,2,011f,temperature,28.7,ok
+7861,R,0x100,3,4799b3,throttle,27.8,ok cnt=153
+7871,R,0x555,1,a5,noise,a5,ok
+7912,R,0x100,3,479a94,throttle,27.8,ok cnt=154
+7938,R,0x200,2,0120,temperature,28.8,ok
+7962,R,0x100,3,479b89,throttle,27.8,ok cnt=155
+7972,R,0x555,1,a5,noise,a5,ok
+8012,R,0x100,3,479cda,throttle,27.8,ok cnt=156
+8036,R,0x200,2,0121,temperature,28.9,ok
+8062,R,0x100,3,479dc7,throttle,27.8,ok cnt=157
+8071,R,0x555,1,a5,noise,a5,ok
+8112,R,0x100,3,479ee0,throttle,27.8,ok cnt=158
+8144,R,0x200,2,0122,temperature,29.0,ok
+8161,R,0x100,3,479ffd,throttle,27.8,ok cnt=159
+8170,R,0x555,1,a5,noise,a5,ok
+8212,R,0x100,3,47a00c,throttle,27.8,ok cnt=160
+8237,R,0x200,2,0123,temperature,29.1,ok
+8262,R,0x100,3,47a111,throttle,27.8,ok cnt=161
+8272,R,0x555,1,a5,noise,a5,ok
+8312,R,0x100,3,47a236,throttle,27.8,ok cnt=162
+8336,R,0x200,2,0124,temperature,29.2,ok
+8362,R,0x100,3,47a32b,throttle,27.8,ok cnt=163
+8371,R,0x555,1,a5,noise,a5,ok
+8412,R,0x100,3,47a478,throttle,27.8,ok cnt=164
+8436,R,0x200,2,0125,temperature,29.3,ok
+8461,R,0x100,3,47a565,throttle,27.8,ok cnt=165
+8471,R,0x555,1,a5,noise,a5,ok
+8512,R,0x100,3,47a642,throttle,27.8,ok cnt=166
+8537,R,0x200,2,0126,temperature,29.4,ok
+8562,R,0x100,3,47a75f,throttle,27.8,ok cnt=167
+8571,R,0x555,1,a5,noise,a5,ok
+8612,R,0x100,3,47a8e4,throttle,27.8,ok cnt=168
+8643,R,0x200,2,0127,temperature,29.5,ok
+8662,R,0x100,3,47a9f9,throttle,27.8,ok cnt=169
+8670,R,0x555,1,a5,noise,a5,ok
+8712,R,0x100,3,47aade,throttle,27.8,ok cnt=170
+8736,R,0x200,2,0128,temperature,29.6,ok
+8761,R,0x100,3,47abc3,throttle,27.8,ok cnt=171
+8771,R,0x555,1,a5,noise,a5,ok
+8812,R,0x100,3,47ac90,throttle,27.8,ok cnt=172
+8837,R,0x200,2,0129,temperature,29.7,ok
+8862,R,0x100,3,47ad8d,throttle,27.8,ok cnt=173
+8872,R,0x555,1,a5,noise,a5,ok
+8912,R,0x100,3,47aeaa,throttle,27.8,ok cnt=174
+8936,R,0x200,2,012a,temperature,29.8,ok
+8962,R,0x100,3,47afb7,throttle,27.8,ok cnt=175
+8971,R,0x555,1,a5,noise,a5,ok
+9011,R,0x100,3,47b0c1,throttle,27.8,ok cnt=176
+9036,R,0x200,2,012b,temperature,29.9,ok
+9061,R,0x100,3,47b1dc,throttle,27.8,ok cnt=177
+9070,R,0x555,1,a5,noise,a5,ok
+9112,R,0x100,3,47b2fb,throttle,27.8,ok cnt=178
+9143,R,0x200,2,012b,temperature,29.9,ok
+9162,R,0x100,3,47b3e6,throttle,27.8,ok cnt=179
+9172,R,0x555,1,a5,noise,a5,ok
+9212,R,0x100,3,47b4b5,throttle,27.8,ok cnt=180
+9236,R,0x200,2,012a,temperature,29.8,ok
+9262,R,0x100,3,47b5a8,throttle,27.8,ok cnt=181
+9271,R,0x555,1,a5,noise,a5,ok
+9311,R,0x100,3,47b68f,throttle,27.8,ok cnt=182
+9336,R,0x200,2,0129,temperature,29.7,ok
+9361,R,0x100,3,47b792,throttle,27.8,ok cnt=183
+9371,R,0x555,1,a5,noise,a5,ok
+9412,R,0x100,3,47b829,throttle,27.8,ok cnt=184
+9436,R,0x200,2,0128,temperature,29.6,ok
+9462,R,0x100,3,47b934,throttle,27.8,ok cnt=185
+9472,R,0x555,1,a5,noise,a5,ok
+9512,R,0x100,3,47ba13,throttle,27.8,ok cnt=186
+9536,R,0x200,2,0127,temperature,29.5,ok
+9562,R,0x100,3,47bb0e,throttle,27.8,ok cnt=187
+9570,R,0x555,1,a5,noise,a5,ok
+9611,R,0x100,3,47bc5d,throttle,27.8,ok cnt=188
+9642,R,0x200,2,0126,temperature,29.4,ok
+9661,R,0x100,3,47bd40,throttle,27.8,ok cnt=189
+9670,R,0x555,1,a5,noise,a5,ok
+9712,R,0x100,3,47be67,throttle,27.8,ok cnt=190
+9736,R,0x200,2,0125,temperature,29.3,ok
+9762,R,0x100,3,47bf7a,throttle,27.8,ok cnt=191
+9772,R,0x555,1,a5,noise,a5,ok
+9812,R,0x100,3,47c098,throttle,27.8,ok cnt=192
+9836,R,0x200,2,0124,temperature,29.2,ok
+9862,R,0x100,3,47c185,throttle,27.8,ok cnt=193
+9871,R,0x555,1,a5,noise,a5,ok
+9911,R,0x100,3,47c2a2,throttle,27.8,ok cnt=194
+9936,R,0x200,2,0123,temperature,29.1,ok
+9961,R,0x100,3,47c3bf,throttle,27.8,ok cnt=195
+9971,R,0x555,1,a5,noise,a5,ok
+10012,R,0x100,3,47c4ec,throttle,27.8,ok cnt=196
+10036,R,0x200,2,0122,temperature,29.0,ok
+10062,R,0x100,3,47c5f1,throttle,27.8,ok cnt=197
+10071,R,0x555,1,a5,noise,a5,ok
+10112,R,0x100,3,47c6d6,throttle,27.8,ok cnt=198
+10141,R,0x200,2,0121,temperature,28.9,ok
+10161,R,0x100,3,47c7cb,throttle,27.8,ok cnt=199
+10170,R,0x555,1,a5,noise,a5,ok
+10211,R,0x100,3,47c870,throttle,27.8,ok cnt=200
+10236,R,0x200,2,0120,temperature,28.8,ok
+10261,R,0x100,3,47c96d,throttle,27.8,ok cnt=201
+10271,R,0x555,1,a5,noise,a5,ok
+10312,R,0x100,3,47ca4a,throttle,27.8,ok cnt=202
+10336,R,0x200,2,011f,temperature,28.7,ok
+10362,R,0x100,3,47cb57,throttle,27.8,ok cnt=203
+10372,R,0x555,1,a5,noise,a5,ok
+10412,R,0x100,3,47cc04,throttle,27.8,ok cnt=204
+10436,R,0x200,2,011e,temperature,28.6,ok
+10461,R,0x100,3,47cd19,throttle,27.8,ok cnt=205
+10471,R,0x555,1,a5,noise,a5,ok
+10512,R,0x100,3,47ce3e,throttle,27.8,ok cnt=206
+10537,R,0x200,2,011d,temperature,28.5,ok
+10562,R,0x100,3,47cf23,throttle,27.8,ok cnt=207
+10571,R,0x555,1,a5,noise,a5,ok
+10612,R,0x100,3,47d055,throttle,27.8,ok cnt=208
+10640,R,0x200,2,011c,temperature,28.4,ok
+10662,R,0x100,3,47d148,throttle,27.8,ok cnt=209
+10671,R,0x555,1,a5,noise,a5,ok
+10712,R,0x100,3,47d26f,throttle,27.8,ok cnt=210
+10736,R,0x200,2,011b,temperature,28.3,ok
+10761,R,0x100,3,47d372,throttle,27.8,ok cnt=211
+10771,R,0x555,1,a5,noise,a5,ok
+10812,R,0x100,3,47d421,throttle,27.8,ok cnt=212
+10837,R,0x200,2,011a,temperature,28.2,ok
+10862,R,0x100,3,47d53c,throttle,27.8,ok cnt=213
+10872,R,0x555,1,a5,noise,a5,ok
+10912,R,0x100,3,47d61b,throttle,27.8,ok cnt=214
+10936,R,0x200,2,0119,temperature,28.1,ok
+10962,R,0x100,3,47d706,throttle,27.8,ok cnt=215
+10971,R,0x555,1,a5,noise,a5,ok
+11013,R,0x100,3,47d8bd,throttle,27.8,ok cnt=216
+11037,R,0x200,2,0118,temperature,28.0,ok
+11062,R,0x100,3,47d9a0,throttle,27.8,ok cnt=217
+11071,R,0x555,1,a5,noise,a5,ok
+11112,R,0x100,3,47da87,throttle,27.8,ok cnt=218
+11140,R,0x200,2,0117,temperature,27.9,ok
+11162,R,0x100,3,47db9a,throttle,27.8,ok cnt=219
+11172,R,0x555,1,a5,noise,a5,ok
+11212,R,0x100,3,47dcc9,throttle,27.8,ok cnt=220
+11236,R,0x200,2,0116,temperature,27.8,ok
+11262,R,0x100,3,47ddd4,throttle,27.8,ok cnt=221
+11271,R,0x555,1,a5,noise,a5,ok
+11311,R,0x100,3,47def3,throttle,27.8,ok cnt=222
+11336,R,0x200,2,0115,temperature,27.7,ok
+11361,R,0x100,3,47dfee,throttle,27.8,ok cnt=223
+11371,R,0x555,1,a5,noise,a5,ok
+11412,R,0x100,3,47e01f,throttle,27.8,ok cnt=224
+11438,R,0x200,2,0114,temperature,27.6,ok
+11463,R,0x100,3,47e102,throttle,27.8,ok cnt=225
+11472,R,0x555,1,a5,noise,a5,ok
+11512,R,0x100,3,47e225,throttle,27.8,ok cnt=226
+11536,R,0x200,2,0113,temperature,27.5,ok
+11562,R,0x100,3,47e338,throttle,27.8,ok cnt=227
+11570,R,0x555,1,a5,noise,a5,ok
+11611,R,0x100,3,47e46b,throttle,27.8,ok cnt=228
+11640,R,0x200,2,0112,temperature,27.4,ok
+11661,R,0x100,3,47e576,throttle,27.8,ok cnt=229
+11670,R,0x555,1,a5,noise,a5,ok
+11712,R,0x100,3,47e651,throttle,27.8,ok cnt=230
+11736,R,0x200,2,0111,temperature,27.3,ok
+11762,R,0x100,3,47e74c,throttle,27.8,ok cnt=231
+11772,R,0x555,1,a5,noise,a5,ok
+11812,R,0x100,3,47e8f7,throttle,27.8,ok cnt=232
+11836,R,0x200,2,0110,temperature,27.2,ok
+11862,R,0x100,3,47e9ea,throttle,27.8,ok cnt=233
+11871,R,0x555,1,a5,noise,a5,ok
+11911,R,0x100,3,47eacd,throttle,27.8,ok cnt=234
+11936,R,0x200,2,010f,temperature,27.1,ok
+11961,R,0x100,3,47ebd0,throttle,27.8,ok cnt=235
+11971,R,0x555,1,a5,noise,a5,ok
+12012,R,0x100,3,47ec83,throttle,27.8,ok cnt=236
+12037,R,0x200,2,010e,temperature,27.0,ok
+12063,R,0x100,3,47ed9e,throttle,27.8,ok cnt=237
+12072,R,0x555,1,a5,noise,a5,ok
+12112,R,0x100,3,47eeb9,throttle,27.8,ok cnt=238
+12138,R,0x200,2,010d,temperature,26.9,ok
+12162,R,0x100,3,47efa4,throttle,27.8,ok cnt=239
+12171,R,0x555,1,a5,noise,a5,ok
+12212,R,0x100,3,47f0d2,throttle,27.8,ok cnt=240
+12237,R,0x200,2,010c,temperature,26.8,ok
+12262,R,0x100,3,47f1cf,throttle,27.8,ok cnt=241
+12272,R,0x555,1,a5,noise,a5,ok
+12313,R,0x100,3,47f2e8,throttle,27.8,ok cnt=242
+12337,R,0x200,2,010b,temperature,26.7,ok
+12363,R,0x100,3,47f3f5,throttle,27.8,ok cnt=243
+12373,R,0x555,1,a5,noise,a5,ok
+12412,R,0x100,3,47f4a6,throttle,27.8,ok cnt=244
+12436,R,0x200,2,010a,temperature,26.6,ok
+12461,R,0x100,3,47f5bb,throttle,27.8,ok cnt=245
+12471,R,0x555,1,a5,noise,a5,ok
+12511,R,0x100,3,47f69c,throttle,27.8,ok cnt=246
+12536,R,0x200,2,0109,temperature,26.5,ok
+12561,R,0x100,3,47f781,throttle,27.8,ok cnt=247
+12571,R,0x555,1,a5,noise,a5,ok
+12613,R,0x100,3,47f83a,throttle,27.8,ok cnt=248
+12638,R,0x200,2,0108,temperature,26.4,ok
+12663,R,0x100,3,47f927,throttle,27.8,ok cnt=249
+12672,R,0x555,1,a5,noise,a5,ok
+12713,R,0x100,3,47fa00,throttle,27.8,ok cnt=250
+12737,R,0x200,2,0107,temperature,26.3,ok
+12762,R,0x100,3,47fb1d,throttle,27.8,ok cnt=251
+12771,R,0x555,1,a5,noise,a5,ok
+12813,R,0x100,3,47fc4e,throttle,27.8,ok cnt=252
+12838,R,0x200,2,0106,temperature,26.2,ok
+12863,R,0x100,3,47fd53,throttle,27.8,ok cnt=253
+12873,R,0x555,1,a5,noise,a5,ok
+12913,R,0x100,3,47fe74,throttle,27.8,ok cnt=254
+12937,R,0x200,2,0105,temperature,26.1,ok
+12963,R,0x100,3,47ff69,throttle,27.8,ok cnt=255
+12972,R,0x555,1,a5,noise,a5,ok
+13012,R,0x100,3,4700ad,throttle,27.8,ok cnt=0
+13036,R,0x200,2,0104,temperature,26.0,ok
+13061,R,0x100,3,4701b0,throttle,27.8,ok cnt=1
+13071,R,0x555,1,a5,noise,a5,ok
+13112,R,0x100,3,470297,throttle,27.8,ok cnt=2
+13138,R,0x200,2,0103,temperature,25.9,ok
+13163,R,0x100,3,47038a,throttle,27.8,ok cnt=3
+13172,R,0x555,1,a5,noise,a5,ok
+13213,R,0x100,3,4704d9,throttle,27.8,ok cnt=4
+13237,R,0x200,2,0102,temperature,25.8,ok
+13263,R,0x100,3,4705c4,throttle,27.8,ok cnt=5
+13271,R,0x555,1,a5,noise,a5,ok
+13313,R,0x100,3,4706e3,throttle,27.8,ok cnt=6
+13337,R,0x200,2,0101,temperature,25.7,ok
+13362,R,0x100,3,4707fe,throttle,27.8,ok cnt=7
+13372,R,0x555,1,a5,noise,a5,ok
+13413,R,0x100,3,470845,throttle,27.8,ok cnt=8
+13438,R,0x200,2,0100,temperature,25.6,ok
+13463,R,0x100,3,470958,throttle,27.8,ok cnt=9
+13473,R,0x555,1,a5,noise,a5,ok
+13512,R,0x100,3,470a7f,throttle,27.8,ok cnt=10
+13536,R,0x200,2,00ff,temperature,25.5,ok
+13562,R,0x100,3,470b62,throttle,27.8,ok cnt=11
+13571,R,0x555,1,a5,noise,a5,ok
+13611,R,0x100,3,470c31,throttle,27.8,ok cnt=12
+13637,R,0x200,2,00fe,temperature,25.4,ok
+13661,R,0x100,3,470d2c,throttle,27.8,ok cnt=13
+13671,R,0x555,1,a5,noise,a5,ok
+13713,R,0x100,3,470e0b,throttle,27.8,ok cnt=14
+13738,R,0x200,2,00fd,temperature,25.3,ok
+13763,R,0x100,3,470f16,throttle,27.8,ok cnt=15
+13772,R,0x555,1,a5,noise,a5,ok
+13813,R,0x100,3,471060,throttle,27.8,ok cnt=16
+13837,R,0x200,2,00fc,temperature,25.2,ok
+13863,R,0x100,3,47117d,throttle,27.8,ok cnt=17
+13872,R,0x555,1,a5,noise,a5,ok
+13912,R,0x100,3,47125a,throttle,27.8,ok cnt=18
+13937,R,0x200,2,00fb,temperature,25.1,ok
+13962,R,0x100,3,471347,throttle,27.8,ok cnt=19
+13972,R,0x555,1,a5,noise,a5,ok
+14012,R,0x100,3,471414,throttle,27.8,ok cnt=20
+14036,R,0x200,2,00fa,temperature,25.0,ok
+14062,R,0x100,3,471509,throttle,27.8,ok cnt=21
+14072,R,0x555,1,a5,noise,a5,ok
+14112,R,0x100,3,47162e,throttle,27.8,ok cnt=22
+14137,R,0x200,2,00f9,temperature,24.9,ok
+14162,R,0x100,3,471733,throttle,27.8,ok cnt=23
+14171,R,0x555,1,a5,noise,a5,ok
+14212,R,0x100,3,471888,throttle,27.8,ok cnt=24
+14237,R,0x200,2,00f8,temperature,24.8,ok
+14262,R,0x100,3,471995,throttle,27.8,ok cnt=25
+14271,R,0x555,1,a5,noise,a5,ok
+14313,R,0x100,3,471ab2,throttle,27.8,ok cnt=26
+14337,R,0x200,2,00f7,temperature,24.7,ok
+14363,R,0x100,3,471baf,throttle,27.8,ok cnt=27
+14372,R,0x555,1,a5,noise,a5,ok
+14413,R,0x100,3,471cfc,throttle,27.8,ok cnt=28
+14437,R,0x200,2,00f6,temperature,24.6,ok
+14463,R,0x100,3,471de1,throttle,27.8,ok cnt=29
+14472,R,0x555,1,a5,noise,a5,ok
+14512,R,0x100,3,471ec6,throttle,27.8,ok cnt=30
+14537,R,0x200,2,00f5,temperature,24.5,ok
+14562,R,0x100,3,471fdb,throttle,27.8,ok cnt=31
+14572,R,0x555,1,a5,noise,a5,ok
+14612,R,0x100,3,47202a,throttle,27.8,ok cnt=32
+14636,R,0x200,2,00f4,temperature,24.4,ok
+14662,R,0x100,3,472137,throttle,27.8,ok cnt=33
+14672,R,0x555,1,a5,noise,a5,ok
+14713,R,0x100,3,472210,throttle,27.8,ok cnt=34
+14737,R,0x200,2,00f3,temperature,24.3,ok
+14762,R,0x100,3,47230d,throttle,27.8,ok cnt=35
+14771,R,0x555,1,a5,noise,a5,ok
+14812,R,0x100,3,47245e,throttle,27.8,ok cnt=36
+14837,R,0x200,2,00f2,temperature,24.2,ok
+14862,R,0x100,3,472543,throttle,27.8,ok cnt=37
+14871,R,0x555,1,a5,noise,a5,ok
+14913,R,0x100,3,472664,throttle,27.8,ok cnt=38
+14937,R,0x200,2,00f1,temperature,24.1,ok
+14963,R,0x100,3,472779,throttle,27.8,ok cnt=39
+14973,R,0x555,1,a5,noise,a5,ok
+15013,R,0x100,3,4728c2,throttle,27.8,ok cnt=40
+15037,R,0x200,2,00f0,temperature,24.0,ok
+15062,R,0x100,3,4729df,throttle,27.8,ok cnt=41
+15072,R,0x555,1,a5,noise,a5,ok
+15112,R,0x100,3,472af8,throttle,27.8,ok cnt=42
+15137,R,0x200,2,00ef,temperature,23.9,ok
+15162,R,0x100,3,472be5,throttle,27.8,ok cnt=43
+15172,R,0x555,1,a5,noise,a5,ok
+15212,R,0x100,3,472cb6,throttle,27.8,ok cnt=44
+15237,R,0x200,2,00ee,temperature,23.8,ok
+15263,R,0x100,3,472dab,throttle,27.8,ok cnt=45
+15272,R,0x555,1,a5,noise,a5,ok
+15313,R,0x100,3,472e8c,throttle,27.8,ok cnt=46
+15337,R,0x200,2,00ed,temperature,23.7,ok
+15362,R,0x100,3,472f91,throttle,27.8,ok cnt=47
+15371,R,0x555,1,a5,noise,a5,ok
+15413,R,0x100,3,4730e7,throttle,27.8,ok cnt=48
+15438,R,0x200,2,00ec,temperature,23.6,ok
+15463,R,0x100,3,4731fa,throttle,27.8,ok cnt=49
+15472,R,0x555,1,a5,noise,a5,ok
+15513,R,0x100,3,4732dd,throttle,27.8,ok cnt=50
+15537,R,0x200,2,00eb,temperature,23.5,ok
+15563,R,0x100,3,4733c0,throttle,27.8,ok cnt=51
+15572,R,0x555,1,a5,noise,a5,ok
+15613,R,0x100,3,473493,throttle,27.8,ok cnt=52
+15637,R,0x200,2,00ea,temperature,23.4,ok
+15662,R,0x100,3,47358e,throttle,27.8,ok cnt=53
+15672,R,0x555,1,a5,noise,a5,ok
+15712,R,0x100,3,4736a9,throttle,27.8,ok cnt=54
+15737,R,0x200,2,00e9,temperature,23.3,ok
+15762,R,0x100,3,4737b4,throttle,27.8,ok cnt=55
+15772,R,0x555,1,a5,noise,a5,ok
+15812,R,0x100,3,47380f,throttle,27.8,ok cnt=56
+15836,R,0x200,2,00e8,temperature,23.2,ok
+15862,R,0x100,3,473912,throttle,27.8,ok cnt=57
+15871,R,0x555,1,a5,noise,a5,ok
+15912,R,0x100,3,473a35,throttle,27.8,ok cnt=58
+15937,R,0x200,2,00e7,temperature,23.1,ok
+15962,R,0x100,3,473b28,throttle,27.8,ok cnt=59
+15971,R,0x555,1,a5,noise,a5,ok
+16013,R,0x100,3,473c7b,throttle,27.8,ok cnt=60
+16038,R,0x200,2,00e6,temperature,23.0,ok
+16063,R,0x100,3,473d66,throttle,27.8,ok cnt=61
+16072,R,0x555,1,a5,noise,a5,ok
+16113,R,0x100,3,473e41,throttle,27.8,ok cnt=62
+16137,R,0x200,2,00e5,temperature,22.9,ok
+16163,R,0x100,3,473f5c,throttle,27.8,ok cnt=63
+16172,R,0x555,1,a5,noise,a5,ok
+16212,R,0x100,3,4740be,throttle,27.8,ok cnt=64
+16237,R,0x200,2,00e4,temperature,22.8,ok
+16262,R,0x100,3,4741a3,throttle,27.8,ok cnt=65
+16272,R,0x555,1,a5,noise,a5,ok
+16312,R,0x100,3,474284,throttle,27.8,ok cnt=66
+16336,R,0x200,2,00e3,temperature,22.7,ok
+16362,R,0x100,3,474399,throttle,27.8,ok cnt=67
+16372,R,0x555,1,a5,noise,a5,ok
+16412,R,0x100,3,4744ca,throttle,27.8,ok cnt=68
+16436,R,0x200,2,00e2,temperature,22.6,ok
+16462,R,0x100,3,4745d7,throttle,27.8,ok cnt=69
+16471,R,0x555,1,a5,noise,a5,ok
+16512,R,0x100,3,4746f0,throttle,27.8,ok cnt=70
+16537,R,0x200,2,00e1,temperature,22.5,ok
+16562,R,0x100,3,4747ed,throttle,27.8,ok cnt=71
+16571,R,0x555,1,a5,noise,a5,ok
+16613,R,0x100,3,474856,throttle,27.8,ok cnt=72
+16637,R,0x200,2,00e0,temperature,22.4,ok
+16663,R,0x100,3,47494b,throttle,27.8,ok cnt=73
+16672,R,0x555,1,a5,noise,a5,ok
+16713,R,0x100,3,474a6c,throttle,27.8,ok cnt=74
+16737,R,0x200,2,00df,temperature,22.3,ok
+16763,R,0x100,3,474b71,throttle,27.8,ok cnt=75
+16772,R,0x555,1,a5,noise,a5,ok
+16812,R,0x100,3,474c22,throttle,27.8,ok cnt=76
+16837,R,0x200,2,00de,temperature,22.2,ok
+16862,R,0x100,3,474d3f,throttle,27.8,ok cnt=77
+16872,R,0x555,1,a5,noise,a5,ok
+16912,R,0x100,3,474e18,throttle,27.8,ok cnt=78
+16937,R,0x200,2,00dd,temperature,22.1,ok
+16963,R,0x100,3,474f05,throttle,27.8,ok cnt=79
+16972,R,0x555,1,a5,noise,a5,ok
+17013,R,0x100,3,475073,throttle,27.8,ok cnt=80
+17037,R,0x200,2,00dc,temperature,22.0,ok
+17062,R,0x100,3,47516e,throttle,27.8,ok cnt=81
+17071,R,0x555,1,a5,noise,a5,ok
+17112,R,0x100,3,475249,throttle,27.8,ok cnt=82
+17137,R,0x200,2,00db,temperature,21.9,ok
+17162,R,0x100,3,475354,throttle,27.8,ok cnt=83
+17172,R,0x555,1,a5,noise,a5,ok
+17213,R,0x100,3,475407,throttle,27.8,ok cnt=84
+17237,R,0x200,2,00da,temperature,21.8,ok
+17263,R,0x100,3,47551a,throttle,27.8,ok cnt=85
+17273,R,0x555,1,a5,noise,a5,ok
+17312,R,0x100,3,47563d,throttle,27.8,ok cnt=86
+17336,R,0x200,2,00d9,temperature,21.7,ok
+17361,R,0x100,3,475720,throttle,27.8,ok cnt=87
+17371,R,0x555,1,a5,noise,a5,ok
+17412,R,0x100,3,47589b,throttle,27.8,ok cnt=88
+17438,R,0x200,2,00d8,temperature,21.6,ok
+17463,R,0x100,3,475986,throttle,27.8,ok cnt=89
+17472,R,0x555,1,a5,noise,a5,ok
+17513,R,0x100,3,475aa1,throttle,27.8,ok cnt=90
+17537,R,0x200,2,00d7,temperature,21.5,ok
+17563,R,0x100,3,475bbc,throttle,27.8,ok cnt=91
+17572,R,0x555,1,a5,noise,a5,ok
+17613,R,0x100,3,475cef,throttle,27.8,ok cnt=92
+17637,R,0x200,2,00d6,temperature,21.4,ok
+17662,R,0x100,3,475df2,throttle,27.8,ok cnt=93
+17672,R,0x555,1,a5,noise,a5,ok
+17713,R,0x100,3,475ed5,throttle,27.8,ok cnt=94
+17738,R,0x200,2,00d5,temperature,21.3,ok
+17763,R,0x100,3,475fc8,throttle,27.8,ok cnt=95
+17773,R,0x555,1,a5,noise,a5,ok
+17812,R,0x100,3,476039,throttle,27.8,ok cnt=96
+17836,R,0x200,2,00d4,temperature,21.2,ok
+17862,R,0x100,3,476124,throttle,27.8,ok cnt=97
+17871,R,0x555,1,a5,noise,a5,ok
+17912,R,0x100,3,476203,throttle,27.8,ok cnt=98
+17936,R,0x200,2,00d3,temperature,21.1,ok
+17961,R,0x100,3,47631e,throttle,27.8,ok cnt=99
+17971,R,0x555,1,a5,noise,a5,ok
+18013,R,0x100,3,47644d,throttle,27.8,ok cnt=100
+18038,R,0x200,2,00d2,temperature,21.0,ok
+18063,R,0x100,3,476550,throttle,27.8,ok cnt=101
+18072,R,0x555,1,a5,noise,a5,ok
+18113,R,0x100,3,476677,throttle,27.8,ok cnt=102
+18137,R,0x200,2,00d1,temperature,20.9,ok
+18163,R,0x100,3,47676a,throttle,27.8,ok cnt=103
+18172,R,0x555,1,a5,noise,a5,ok
+18212,R,0x100,3,4768d1,throttle,27.8,ok cnt=104
+18237,R,0x200,2,00d0,temperature,20.8,ok
+18262,R,0x100,3,4769cc,throttle,27.8,ok cnt=105
+18272,R,0x555,1,a5,noise,a5,ok
+18312,R,0x100,3,476aeb,throttle,27.8,ok cnt=106
+18337,R,0x200,2,00cf,temperature,20.7,ok
+18362,R,0x100,3,476bf6,throttle,27.8,ok cnt=107
+18372,R,0x555,1,a5,noise,a5,ok
+18412,R,0x100,3,476ca5,throttle,27.8,ok cnt=108
+18436,R,0x200,2,00ce,temperature,20.6,ok
+18462,R,0x100,3,476db8,throttle,27.8,ok cnt=109
+18471,R,0x555,1,a5,noise,a5,ok
+18512,R,0x100,3,476e9f,throttle,27.8,ok cnt=110
+18537,R,0x200,2,00cd,temperature,20.5,ok
+18562,R,0x100,3,476f82,throttle,27.8,ok cnt=111
+18571,R,0x555,1,a5,noise,a5,ok
+18613,R,0x100,3,4770f4,throttle,27.8,ok cnt=112
+18637,R,0x200,2,00cc,temperature,20.4,ok
+18663,R,0x100,3,4771e9,throttle,27.8,ok cnt=113
+18673,R,0x555,1,a5,noise,a5,ok
+18713,R,0x100,3,4772ce,throttle,27.8,ok cnt=114
+18737,R,0x200,2,00cb,temperature,20.3,ok
+18763,R,0x100,3,4773d3,throttle,27.8,ok cnt=115
+18772,R,0x555,1,a5,noise,a5,ok
+18811,R,0x100,3,477480,throttle,27.8,ok cnt=116
+18836,R,0x200,2,00ca,temperature,20.2,ok
+18861,R,0x100,3,47759d,throttle,27.8,ok cnt=117
+18871,R,0x555,1,a5,noise,a5,ok
+18912,R,0x100,3,4776ba,throttle,27.8,ok cnt=118
+18937,R,0x200,2,00c9,temperature,20.1,ok
+18963,R,0x100,3,4777a7,throttle,27.8,ok cnt=119
+18972,R,0x555,1,a5,noise,a5,ok
+19013,R,0x100,3,47781c,throttle,27.8,ok cnt=120
+19037,R,0x200,2,00c8,temperature,20.0,ok
+19063,R,0x100,3,477901,throttle,27.8,ok cnt=121
+19071,R,0x555,1,a5,noise,a5,ok
+19112,R,0x100,3,477a26,throttle,27.8,ok cnt=122
+19137,R,0x200,2,00c8,temperature,20.0,ok
+19162,R,0x100,3,477b3b,throttle,27.8,ok cnt=123
+19172,R,0x555,1,a5,noise,a5,ok
+19213,R,0x100,3,477c68,throttle,27.8,ok cnt=124
+19237,R,0x200,2,00c9,temperature,20.1,ok
+19263,R,0x100,3,477d75,throttle,27.8,ok cnt=125
+19273,R,0x555,1,a5,noise,a5,ok
+19312,R,0x100,3,477e52,throttle,27.8,ok cnt=126
+19336,R,0x200,2,00ca,temperature,20.2,ok
+19363,R,0x100,3,477f4f,throttle,27.8,ok cnt=127
+19371,R,0x555,1,a5,noise,a5,ok
+19412,R,0x100,3,47808b,throttle,27.8,ok cnt=128
+19437,R,0x200,2,00cb,temperature,20.3,ok
+19462,R,0x100,3,478196,throttle,27.8,ok cnt=129
+19471,R,0x555,1,a5,noise,a5,ok
+19513,R,0x100,3,4782b1,throttle,27.8,ok cnt=130
+19537,R,0x200,2,00cc,temperature,20.4,ok
+19563,R,0x100,3,4783ac,throttle,27.8,ok cnt=131
+19573,R,0x555,1,a5,noise,a5,ok
+19613,R,0x100,3,4784ff,throttle,27.8,ok cnt=132
+19637,R,0x200,2,00cd,temperature,20.5,ok
+19662,R,0x100,3,4785e2,throttle,27.8,ok cnt=133
+19672,R,0x555,1,a5,noise,a5,ok
+19711,R,0x100,3,4786c5,throttle,27.8,ok cnt=134
+19736,R,0x200,2,00ce,temperature,20.6,ok
+19762,R,0x100,3,4787d8,throttle,27.8,ok cnt=135
+19771,R,0x555,1,a5,noise,a5,ok
+19813,R,0x100,3,478863,throttle,27.8,ok cnt=136
+19837,R,0x200,2,00cf,temperature,20.7,ok
+19863,R,0x100,3,47897e,throttle,27.8,ok cnt=137
+19872,R,0x555,1,a5,noise,a5,ok
+19913,R,0x100,3,478a59,throttle,27.8,ok cnt=138
+19937,R,0x200,2,00d0,temperature,20.8,ok
+19962,R,0x100,3,478b44,throttle,27.8,ok cnt=139
+19972,R,0x555,1,a5,noise,a5,ok
+20012,R,0x100,3,478c17,throttle,27.8,ok cnt=140
+20037,R,0x200,2,00d1,temperature,20.9,ok
+20062,R,0x100,3,478d0a,throttle,27.8,ok cnt=141
+20072,R,0x555,1,a5,noise,a5,ok
+20112,R,0x100,3,478e2d,throttle,27.8,ok cnt=142
+20137,R,0x200,2,00d2,temperature,21.0,ok
+20163,R,0x100,3,478f30,throttle,27.8,ok cnt=143
+20171,R,0x555,1,a5,noise,a5,ok
+20213,R,0x100,3,479046,throttle,27.8,ok cnt=144
+20237,R,0x200,2,00d3,temperature,21.1,ok
+20262,R,0x100,3,47915b,throttle,27.8,ok cnt=145
+20271,R,0x555,1,a5,noise,a5,ok
+20313,R,0x100,3,47927c,throttle,27.8,ok cnt=146
+20338,R,0x200,2,00d4,temperature,21.2,ok
+20363,R,0x100,3,479361,throttle,27.8,ok cnt=147
+20373,R,0x555,1,a5,noise,a5,ok
+20413,R,0x100,3,479432,throttle,27.8,ok cnt=148
+20437,R,0x200,2,00d5,temperature,21.3,ok
+20463,R,0x100,3,47952f,throttle,27.8,ok cnt=149
+20472,R,0x555,1,a5,noise,a5,ok
+20512,R,0x100,3,479608,throttle,27.8,ok cnt=150
+20537,R,0x200,2,00d6,temperature,21.4,ok
+20561,R,0x100,3,479715,throttle,27.8,ok cnt=151
+20571,R,0x555,1,a5,noise,a5,ok
+20613,R,0x100,3,4798ae,throttle,27.8,ok cnt=152
+20638,R,0x200,2,00d7,temperature,21.5,ok
+20663,R,0x100,3,4799b3,throttle,27.8,ok cnt=153
+20672,R,0x555,1,a5,noise,a5,ok
+20713,R,0x100,3,479a94,throttle,27.8,ok cnt=154
+20737,R,0x200,2,00d8,temperature,21.6,ok
+20763,R,0x100,3,479b89,throttle,27.8,ok cnt=155
+20772,R,0x555,1,a5,noise,a5,ok
+20812,R,0x100,3,479cda,throttle,27.8,ok cnt=156
+20837,R,0x200,2,00d9,temperature,21.7,ok
+20862,R,0x100,3,479dc7,throttle,27.8,ok cnt=157
+20872,R,0x555,1,a5,noise,a5,ok
+20912,R,0x100,3,479ee0,throttle,27.8,ok cnt=158
+20937,R,0x200,2,00da,temperature,21.8,ok
+20962,R,0x100,3,479ffd,throttle,27.8,ok cnt=159
+20972,R,0x555,1,a5,noise,a5,ok
+21012,R,0x100,3,47a00c,throttle,27.8,ok cnt=160
+21036,R,0x200,2,00db,temperature,21.9,ok
+21062,R,0x100,3,47a111,throttle,27.8,ok cnt=161
+21071,R,0x555,1,a5,noise,a5,ok
+21112,R,0x100,3,47a236,throttle,27.8,ok cnt=162
+21137,R,0x200,2,00dc,temperature,22.0,ok
+21162,R,0x100,3,47a32b,throttle,27.8,ok cnt=163
+21171,R,0x555,1,a5,noise,a5,ok
+21213,R,0x100,3,47a478,throttle,27.8,ok cnt=164
+21237,R,0x200,2,00dd,temperature,22.1,ok
+21263,R,0x100,3,47a565,throttle,27.8,ok cnt=165
+21273,R,0x555,1,a5,noise,a5,ok
+21313,R,0x100,3,47a642,throttle,27.8,ok cnt=166
+21337,R,0x200,2,00de,temperature,22.2,ok
+21363,R,0x100,3,47a75f,throttle,27.8,ok cnt=167
+21372,R,0x555,1,a5,noise,a5,ok
+21411,R,0x100,3,47a8e4,throttle,27.8,ok cnt=168
+21436,R,0x200,2,00df,temperature,22.3,ok
+21461,R,0x100,3,47a9f9,throttle,27.8,ok cnt=169
+21471,R,0x555,1,a5,noise,a5,ok
+21512,R,0x100,3,47aade,throttle,27.8,ok cnt=170
+21536,R,0x200,2,00e0,temperature,22.4,ok
+21563,R,0x100,3,47abc3,throttle,27.8,ok cnt=171
+21572,R,0x555,1,a5,noise,a5,ok
+21613,R,0x100,3,47ac90,throttle,27.8,ok cnt=172
+21637,R,0x200,2,00e1,temperature,22.5,ok
+21663,R,0x100,3,47ad8d,throttle,27.8,ok cnt=173
+21671,R,0x555,1,a5,noise,a5,ok
+21712,R,0x100,3,47aeaa,throttle,27.8,ok cnt=174
+21737,R,0x200,2,00e2,temperature,22.6,ok
+21762,R,0x100,3,47afb7,throttle,27.8,ok cnt=175
+21771,R,0x555,1,a5,noise,a5,ok
+21813,R,0x100,3,47b0c1,throttle,27.8,ok cnt=176
+21837,R,0x200,2,00e3,temperature,22.7,ok
+21863,R,0x100,3,47b1dc,throttle,27.8,ok cnt=177
+21873,R,0x555,1,a5,noise,a5,ok
+21912,R,0x100,3,47b2fb,throttle,27.8,ok cnt=178
+21936,R,0x200,2,00e4,temperature,22.8,ok
+21961,R,0x100,3,47b3e6,throttle,27.8,ok cnt=179
+21971,R,0x555,1,a5,noise,a5,ok
+22011,R,0x100,3,47b4b5,throttle,27.8,ok cnt=180
+22036,R,0x200,2,00e5,temperature,22.9,ok
+22061,R,0x100,3,47b5a8,throttle,27.8,ok cnt=181
+22071,R,0x555,1,a5,noise,a5,ok
+22113,R,0x100,3,47b68f,throttle,27.8,ok cnt=182
+22137,R,0x200,2,00e6,temperature,23.0,ok
+22163,R,0x100,3,47b792,throttle,27.8,ok cnt=183
+22172,R,0x555,1,a5,noise,a5,ok
+22213,R,0x100,3,47b829,throttle,27.8,ok cnt=184
+22237,R,0x200,2,00e7,temperature,23.1,ok
+22262,R,0x100,3,47b934,throttle,27.8,ok cnt=185
+22271,R,0x555,1,a5,noise,a5,ok
+22313,R,0x100,3,47ba13,throttle,27.8,ok cnt=186
+22338,R,0x200,2,00e8,temperature,23.2,ok
+22363,R,0x100,3,47bb0e,throttle,27.8,ok cnt=187
+22373,R,0x555,1,a5,noise,a5,ok
+22412,R,0x100,3,47bc5d,throttle,27.8,ok cnt=188
+22436,R,0x200,2,00e9,temperature,23.3,ok
+22462,R,0x100,3,47bd40,throttle,27.8,ok cnt=189
+22472,R,0x555,1,a5,noise,a5,ok
+22512,R,0x100,3,47be67,throttle,27.8,ok cnt=190
+22537,R,0x200,2,00ea,temperature,23.4,ok
+22561,R,0x100,3,47bf7a,throttle,27.8,ok cnt=191
+22571,R,0x555,1,a5,noise,a5,ok
+22613,R,0x100,3,47c098,throttle,27.8,ok cnt=192
+22638,R,0x200,2,00eb,temperature,23.5,ok
+22663,R,0x100,3,47c185,throttle,27.8,ok cnt=193
+22672,R,0x555,1,a5,noise,a5,ok
+22713,R,0x100,3,47c2a2,throttle,27.8,ok cnt=194
+22737,R,0x200,2,00ec,temperature,23.6,ok
+22763,R,0x100,3,47c3bf,throttle,27.8,ok cnt=195
+22772,R,0x555,1,a5,noise,a5,ok
+22813,R,0x100,3,47c4ec,throttle,27.8,ok cnt=196
+22837,R,0x200,2,00ed,temperature,23.7,ok
+22862,R,0x100,3,47c5f1,throttle,27.8,ok cnt=197
+22872,R,0x555,1,a5,noise,a5,ok
+22912,R,0x100,3,47c6d6,throttle,27.8,ok cnt=198
+22937,R,0x200,2,00ee,temperature,23.8,ok
+22962,R,0x100,3,47c7cb,throttle,27.8,ok cnt=199
+22972,R,0x555,1,a5,noise,a5,ok
+23012,R,0x100,3,47c870,throttle,27.8,ok cnt=200
+23036,R,0x200,2,00ef,temperature,23.9,ok
+23062,R,0x100,3,47c96d,throttle,27.8,ok cnt=201
+23071,R,0x555,1,a5,noise,a5,ok
+23112,R,0x100,3,47ca4a,throttle,27.8,ok cnt=202
+23137,R,0x200,2,00f0,temperature,24.0,ok
+23162,R,0x100,3,47cb57,throttle,27.8,ok cnt=203
+23171,R,0x555,1,a5,noise,a5,ok
+23213,R,0x100,3,47cc04,throttle,27.8,ok cnt=204
+23238,R,0x200,2,00f1,temperature,24.1,ok
+23263,R,0x100,3,47cd19,throttle,27.8,ok cnt=205
+23272,R,0x555,1,a5,noise,a5,ok
+23313,R,0x100,3,47ce3e,throttle,27.8,ok cnt=206
+23337,R,0x200,2,00f2,temperature,24.2,ok
+23363,R,0x100,3,47cf23,throttle,27.8,ok cnt=207
+23372,R,0x555,1,a5,noise,a5,ok
+23411,R,0x100,3,47d055,throttle,27.8,ok cnt=208
+23436,R,0x200,2,00f3,temperature,24.3,ok
+23461,R,0x100,3,47d148,throttle,27.8,ok cnt=209
+23471,R,0x555,1,a5,noise,a5,ok
+23512,R,0x100,3,47d26f,throttle,27.8,ok cnt=210
+23537,R,0x200,2,00f4,temperature,24.4,ok
+23562,R,0x100,3,47d372,throttle,27.8,ok cnt=211
+23572,R,0x555,1,a5,noise,a5,ok
+23622,R,0x100,3,47d421,throttle,27.8,ok cnt=212
+23637,R,0x200,2,00f5,temperature,24.5,ok
+23663,R,0x100,3,47d53c,throttle,27.8,ok cnt=213
+23671,R,0x555,1,a5,noise,a5,ok
+23712,R,0x100,3,47d61b,throttle,27.8,ok cnt=214
+23737,R,0x200,2,00f6,temperature,24.6,ok
+23762,R,0x100,3,47d706,throttle,27.8,ok cnt=215
+23771,R,0x555,1,a5,noise,a5,ok
+23813,R,0x100,3,47d8bd,throttle,27.8,ok cnt=216
+23837,R,0x200,2,00f7,temperature,24.7,ok
+23863,R,0x100,3,47d9a0,throttle,27.8,ok cnt=217
+23873,R,0x555,1,a5,noise,a5,ok
+23913,R,0x100,3,47da87,throttle,27.8,ok cnt=218
+23937,R,0x200,2,00f8,temperature,24.8,ok
+23963,R,0x100,3,47db9a,throttle,27.8,ok cnt=219
+23972,R,0x555,1,a5,noise,a5,ok
+24011,R,0x100,3,47dcc9,throttle,27.8,ok cnt=220
+24036,R,0x200,2,00f9,temperature,24.9,ok
+24061,R,0x100,3,47ddd4,throttle,27.8,ok cnt=221
+24071,R,0x555,1,a5,noise,a5,ok
+24121,R,0x100,3,47def3,throttle,27.8,ok cnt=222
+24137,R,0x200,2,00fa,temperature,25.0,ok
+24163,R,0x100,3,47dfee,throttle,27.8,ok cnt=223
+24172,R,0x555,1,a5,noise,a5,ok
+24213,R,0x100,3,47e01f,throttle,27.8,ok cnt=224
+24237,R,0x200,2,00fb,temperature,25.1,ok
+24262,R,0x100,3,47e102,throttle,27.8,ok cnt=225
+24271,R,0x555,1,a5,noise,a5,ok
+24312,R,0x100,3,47e225,throttle,27.8,ok cnt=226
+24337,R,0x200,2,00fc,temperature,25.2,ok
+24362,R,0x100,3,47e338,throttle,27.8,ok cnt=227
+24372,R,0x555,1,a5,noise,a5,ok
+24413,R,0x100,3,47e46b,throttle,27.8,ok cnt=228
+24437,R,0x200,2,00fd,temperature,25.3,ok
+24463,R,0x100,3,47e576,throttle,27.8,ok cnt=229
+24473,R,0x555,1,a5,noise,a5,ok
+24513,R,0x100,3,47e651,throttle,27.8,ok cnt=230
+24537,R,0x200,2,00fe,temperature,25.4,ok
+24562,R,0x100,3,47e74c,throttle,27.8,ok cnt=231
+24572,R,0x555,1,a5,noise,a5,ok
+24620,R,0x100,3,47e8f7,throttle,27.8,ok cnt=232
+24636,R,0x200,2,00ff,temperature,25.5,ok
+24661,R,0x100,3,47e9ea,throttle,27.8,ok cnt=233
+24671,R,0x555,1,a5,noise,a5,ok
+24713,R,0x100,3,47eacd,throttle,27.8,ok cnt=234
+24737,R,0x200,2,0100,temperature,25.6,ok
+24763,R,0x100,3,47ebd0,throttle,27.8,ok cnt=235
+24772,R,0x555,1,a5,noise,a5,ok
+24813,R,0x100,3,47ec83,throttle,27.8,ok cnt=236
+24837,R,0x200,2,0101,temperature,25.7,ok
+24862,R,0x100,3,47ed9e,throttle,27.8,ok cnt=237
+24871,R,0x555,1,a5,noise,a5,ok
+24913,R,0x100,3,47eeb9,throttle,27.8,ok cnt=238
+24938,R,0x200,2,0102,temperature,25.8,ok
+24963,R,0x100,3,47efa4,throttle,27.8,ok cnt=239
+24973,R,0x555,1,a5,noise,a5,ok
+25013,R,0x100,3,47f0d2,throttle,27.8,ok cnt=240
+25037,R,0x200,2,0103,temperature,25.9,ok
+25063,R,0x100,3,47f1cf,throttle,27.8,ok cnt=241
+25072,R,0x555,1,a5,noise,a5,ok
+25120,R,0x100,3,47f2e8,throttle,27.8,ok cnt=242
+25137,R,0x200,2,0104,temperature,26.0,ok
+25162,R,0x100,3,47f3f5,throttle,27.8,ok cnt=243
+25172,R,0x555,1,a5,noise,a5,ok
+25212,R,0x100,3,47f4a6,throttle,27.8,ok cnt=244
+25237,R,0x200,2,0105,temperature,26.1,ok
+25262,R,0x100,3,47f5bb,throttle,27.8,ok cnt=245
+25272,R,0x555,1,a5,noise,a5,ok
+25313,R,0x100,3,47f69c,throttle,27.8,ok cnt=246
+25337,R,0x200,2,0106,temperature,26.2,ok
+25363,R,0x100,3,47f781,throttle,27.8,ok cnt=247
+25371,R,0x555,1,a5,noise,a5,ok
+25412,R,0x100,3,47f83a,throttle,27.8,ok cnt=248
+25437,R,0x200,2,0107,temperature,26.3,ok
+25462,R,0x100,3,47f927,throttle,27.8,ok cnt=249
+25471,R,0x555,1,a5,noise,a5,ok
+25513,R,0x100,3,47fa00,throttle,27.8,ok cnt=250
+25538,R,0x200,2,0108,temperature,26.4,ok
+25563,R,0x100,3,47fb1d,throttle,27.8,ok cnt=251
+25573,R,0x555,1,a5,noise,a5,ok
+25619,R,0x100,3,47fc4e,throttle,27.8,ok cnt=252
+25637,R,0x200,2,0109,temperature,26.5,ok
+25663,R,0x100,3,47fd53,throttle,27.8,ok cnt=253
+25672,R,0x555,1,a5,noise,a5,ok
+25711,R,0x100,3,47fe74,throttle,27.8,ok cnt=254
+25736,R,0x200,2,010a,temperature,26.6,ok
+25761,R,0x100,3,47ff69,throttle,27.8,ok cnt=255
+25771,R,0x555,1,a5,noise,a5,ok
+25813,R,0x100,3,4700ad,throttle,27.8,ok cnt=0
+25838,R,0x200,2,010b,temperature,26.7,ok
+25863,R,0x100,3,4701b0,throttle,27.8,ok cnt=1
+25872,R,0x555,1,a5,noise,a5,ok
+25913,R,0x100,3,470297,throttle,27.8,ok cnt=2
+25937,R,0x200,2,010c,temperature,26.8,ok
+25963,R,0x100,3,47038a,throttle,27.8,ok cnt=3
+25971,R,0x555,1,a5,noise,a5,ok
+26012,R,0x100,3,4704d9,throttle,27.8,ok cnt=4
+26037,R,0x200,2,010d,temperature,26.9,ok
+26062,R,0x100,3,4705c4,throttle,27.8,ok cnt=5
+26072,R,0x555,1,a5,noise,a5,ok
+26118,R,0x100,3,4706e3,throttle,27.8,ok cnt=6
+26137,R,0x200,2,010e,temperature,27.0,ok
+26163,R,0x100,3,4707fe,throttle,27.8,ok cnt=7
+26173,R,0x555,1,a5,noise,a5,ok
+26212,R,0x100,3,470845,throttle,27.8,ok cnt=8
+26236,R,0x200,2,010f,temperature,27.1,ok
+26262,R,0x100,3,470958,throttle,27.8,ok cnt=9
+26271,R,0x555,1,a5,noise,a5,ok
+26312,R,0x100,3,470a7f,throttle,27.8,ok cnt=10
+26337,R,0x200,2,0110,temperature,27.2,ok
+26362,R,0x100,3,470b62,throttle,27.8,ok cnt=11
+26371,R,0x555,1,a5,noise,a5,ok
+26413,R,0x100,3,470c31,throttle,27.8,ok cnt=12
+26437,R,0x200,2,0111,temperature,27.3,ok
+26463,R,0x100,3,470d2c,throttle,27.8,ok cnt=13
+26473,R,0x555,1,a5,noise,a5,ok
+26513,R,0x100,3,470e0b,throttle,27.8,ok cnt=14
+26537,R,0x200,2,0112,temperature,27.4,ok
+26562,R,0x100,3,470f16,throttle,27.8,ok cnt=15
+26572,R,0x555,1,a5,noise,a5,ok
+26617,R,0x100,3,471060,throttle,27.8,ok cnt=16
+26636,R,0x200,2,0113,temperature,27.5,ok
+26661,R,0x100,3,47117d,throttle,27.8,ok cnt=17
+26671,R,0x555,1,a5,noise,a5,ok
+26713,R,0x100,3,47125a,throttle,27.8,ok cnt=18
+26737,R,0x200,2,0114,temperature,27.6,ok
+26763,R,0x100,3,471347,throttle,27.8,ok cnt=19
+26772,R,0x555,1,a5,noise,a5,ok
+26813,R,0x100,3,471414,throttle,27.8,ok cnt=20
+26837,R,0x200,2,0115,temperature,27.7,ok
+26862,R,0x100,3,471509,throttle,27.8,ok cnt=21
+26871,R,0x555,1,a5,noise,a5,ok
+26912,R,0x100,3,47162e,throttle,27.8,ok cnt=22
+26937,R,0x200,2,0116,temperature,27.8,ok
+26962,R,0x100,3,471733,throttle,27.8,ok cnt=23
+26972,R,0x555,1,a5,noise,a5,ok
+27013,R,0x100,3,471888,throttle,27.8,ok cnt=24
+27037,R,0x200,2,0117,temperature,27.9,ok
+27063,R,0x100,3,471995,throttle,27.8,ok cnt=25
+27073,R,0x555,1,a5,noise,a5,ok
+27117,R,0x100,3,471ab2,throttle,27.8,ok cnt=26
+27136,R,0x200,2,0118,temperature,28.0,ok
+27161,R,0x100,3,471baf,throttle,27.8,ok cnt=27
+27171,R,0x555,1,a5,noise,a5,ok
+27212,R,0x100,3,471cfc,throttle,27.8,ok cnt=28
+27238,R,0x200,2,0119,temperature,28.1,ok
+27263,R,0x100,3,471de1,throttle,27.8,ok cnt=29
+27272,R,0x555,1,a5,noise,a5,ok
+27313,R,0x100,3,471ec6,throttle,27.8,ok cnt=30
+27337,R,0x200,2,011a,temperature,28.2,ok
+27363,R,0x100,3,471fdb,throttle,27.8,ok cnt=31
+27371,R,0x555,1,a5,noise,a5,ok
+27413,R,0x100,3,47202a,throttle,27.8,ok cnt=32
+27437,R,0x200,2,011b,temperature,28.3,ok
+27462,R,0x100,3,472137,throttle,27.8,ok cnt=33
+27472,R,0x555,1,a5,noise,a5,ok
+27513,R,0x100,3,472210,throttle,27.8,ok cnt=34
+27538,R,0x200,2,011c,temperature,28.4,ok
+27563,R,0x100,3,47230d,throttle,27.8,ok cnt=35
+27573,R,0x555,1,a5,noise,a5,ok
+27616,R,0x100,3,47245e,throttle,27.8,ok cnt=36
+27636,R,0x200,2,011d,temperature,28.5,ok
+27662,R,0x100,3,472543,throttle,27.8,ok cnt=37
+27671,R,0x555,1,a5,noise,a5,ok
+27712,R,0x100,3,472664,throttle,27.8,ok cnt=38
+27737,R,0x200,2,011e,temperature,28.6,ok
+27762,R,0x100,3,472779,throttle,27.8,ok cnt=39
+27771,R,0x555,1,a5,noise,a5,ok
+27813,R,0x100,3,4728c2,throttle,27.8,ok cnt=40
+27838,R,0x200,2,011f,temperature,28.7,ok
+27863,R,0x100,3,4729df,throttle,27.8,ok cnt=41
+27872,R,0x555,1,a5,noise,a5,ok
+27913,R,0x100,3,472af8,throttle,27.8,ok cnt=42
+27937,R,0x200,2,0120,temperature,28.8,ok
+27963,R,0x100,3,472be5,throttle,27.8,ok cnt=43
+27972,R,0x555,1,a5,noise,a5,ok
+28012,R,0x100,3,472cb6,throttle,27.8,ok cnt=44
+28037,R,0x200,2,0121,temperature,28.9,ok
+28062,R,0x100,3,472dab,throttle,27.8,ok cnt=45
+28072,R,0x555,1,a5,noise,a5,ok
+28115,R,0x100,3,472e8c,throttle,27.8,ok cnt=46
+28137,R,0x200,2,0122,temperature,29.0,ok
+28162,R,0x100,3,472f91,throttle,27.8,ok cnt=47
+28172,R,0x555,1,a5,noise,a5,ok
+28212,R,0x100,3,4730e7,throttle,27.8,ok cnt=48
+28236,R,0x200,2,0123,temperature,29.1,ok
+28262,R,0x100,3,4731fa,throttle,27.8,ok cnt=49
+28271,R,0x555,1,a5,noise,a5,ok
+28311,R,0x100,3,4732dd,throttle,27.8,ok cnt=50
+28337,R,0x200,2,0124,temperature,29.2,ok
+28362,R,0x100,3,4733c0,throttle,27.8,ok cnt=51
+28371,R,0x555,1,a5,noise,a5,ok
+28413,R,0x100,3,473493,throttle,27.8,ok cnt=52
+28437,R,0x200,2,0125,temperature,29.3,ok
+28463,R,0x100,3,47358e,throttle,27.8,ok cnt=53
+28472,R,0x555,1,a5,noise,a5,ok
+28513,R,0x100,3,4736a9,throttle,27.8,ok cnt=54
+28537,R,0x200,2,0126,temperature,29.4,ok
+28563,R,0x100,3,4737b4,throttle,27.8,ok cnt=55
+28572,R,0x555,1,a5,noise,a5,ok
+28614,R,0x100,3,47380f,throttle,27.8,ok cnt=56
+28637,R,0x200,2,0127,temperature,29.5,ok
+28662,R,0x100,3,473912,throttle,27.8,ok cnt=57
+28672,R,0x555,1,a5,noise,a5,ok
+28713,R,0x100,3,473a35,throttle,27.8,ok cnt=58
+28737,R,0x200,2,0128,temperature,29.6,ok
+28763,R,0x100,3,473b28,throttle,27.8,ok cnt=59
+28773,R,0x555,1,a5,noise,a5,ok
+28812,R,0x100,3,473c7b,throttle,27.8,ok cnt=60
+28836,R,0x200,2,0129,temperature,29.7,ok
+28862,R,0x100,3,473d66,throttle,27.8,ok cnt=61
+28871,R,0x555,1,a5,noise,a5,ok
+28911,R,0x100,3,473e41,throttle,27.8,ok cnt=62
+28937,R,0x200,2,012a,temperature,29.8,ok
+28962,R,0x100,3,473f5c,throttle,27.8,ok cnt=63
+28971,R,0x555,1,a5,noise,a5,ok
+29013,R,0x100,3,4740be,throttle,27.8,ok cnt=64
+29037,R,0x200,2,012b,temperature,29.9,ok
+29063,R,0x100,3,4741a3,throttle,27.8,ok cnt=65
+29072,R,0x555,1,a5,noise,a5,ok
+29122,R,0x100,3,474284,throttle,27.8,ok cnt=66
+29147,R,0x200,2,012a,temperature,29.8,ok
+29172,R,0x100,3,474399,throttle,27.8,ok cnt=67
+29182,R,0x555,1,a5,noise,a5,ok
+29212,R,0x100,3,4744ca,throttle,27.8,ok cnt=68
+29237,R,0x200,2,012a,temperature,29.8,ok
+29262,R,0x100,3,4745d7,throttle,27.8,ok cnt=69
+29272,R,0x555,1,a5,noise,a5,ok
+29312,R,0x100,3,4746f0,throttle,27.8,ok cnt=70
+29336,R,0x200,2,0129,temperature,29.7,ok
+29362,R,0x100,3,4747ed,throttle,27.8,ok cnt=71
+29372,R,0x555,1,a5,noise,a5,ok
+29412,R,0x100,3,474856,throttle,27.8,ok cnt=72
+29437,R,0x200,2,0128,temperature,29.6,ok
+29462,R,0x100,3,47494b,throttle,27.8,ok cnt=73
+29471,R,0x555,1,a5,noise,a5,ok
+29513,R,0x100,3,474a6c,throttle,27.8,ok cnt=74
+29538,R,0x200,2,0126,temperature,29.4,ok
+29563,R,0x100,3,474b71,throttle,27.8,ok cnt=75
+29572,R,0x555,1,a5,noise,a5,ok
+29622,R,0x100,3,474c22,throttle,27.8,ok cnt=76
+29646,R,0x200,2,0125,temperature,29.3,ok
+29672,R,0x100,3,474d3f,throttle,27.8,ok cnt=77
+29681,R,0x555,1,a5,noise,a5,ok
+29713,R,0x100,3,474e18,throttle,27.8,ok cnt=78
+29737,R,0x200,2,0124,temperature,29.2,ok
+29762,R,0x100,3,474f05,throttle,27.8,ok cnt=79
+29772,R,0x555,1,a5,noise,a5,ok
+29812,R,0x100,3,475073,throttle,27.8,ok cnt=80
+29837,R,0x200,2,0123,temperature,29.1,ok
+29862,R,0x100,3,47516e,throttle,27.8,ok cnt=81
+29872,R,0x555,1,a5,noise,a5,ok
+29912,R,0x100,3,475249,throttle,27.8,ok cnt=82
+29936,R,0x200,2,0122,temperature,29.0,ok
+29962,R,0x100,3,475354,throttle,27.8,ok cnt=83
+29971,R,0x555,1,a5,noise,a5,ok
+30013,R,0x100,3,475407,throttle,27.8,ok cnt=84
+30037,R,0x200,2,0121,temperature,28.9,ok
+30062,R,0x100,3,47551a,throttle,27.8,ok cnt=85
+30071,R,0x555,1,a5,noise,a5,ok
+30121,R,0x100,3,47563d,throttle,27.8,ok cnt=86
+30145,R,0x200,2,0120,temperature,28.8,ok
+30171,R,0x100,3,475720,throttle,27.8,ok cnt=87
+30181,R,0x555,1,a5,noise,a5,ok
+30213,R,0x100,3,47589b,throttle,27.8,ok cnt=88
+30237,R,0x200,2,011f,temperature,28.7,ok
+30263,R,0x100,3,475986,throttle,27.8,ok cnt=89
+30272,R,0x555,1,a5,noise,a5,ok
+30312,R,0x100,3,475aa1,throttle,27.8,ok cnt=90
+30337,R,0x200,2,011e,temperature,28.6,ok
+30362,R,0x100,3,475bbc,throttle,27.8,ok cnt=91
+30372,R,0x555,1,a5,noise,a5,ok
+30412,R,0x100,3,475cef,throttle,27.8,ok cnt=92
+30437,R,0x200,2,011d,temperature,28.5,ok
+30462,R,0x100,3,475df2,throttle,27.8,ok cnt=93
+30472,R,0x555,1,a5,noise,a5,ok
+30513,R,0x100,3,475ed5,throttle,27.8,ok cnt=94
+30537,R,0x200,2,011c,temperature,28.4,ok
+30563,R,0x100,3,475fc8,throttle,27.8,ok cnt=95
+30571,R,0x555,1,a5,noise,a5,ok
+30621,R,0x100,3,476039,throttle,27.8,ok cnt=96
+30646,R,0x200,2,011b,temperature,28.3,ok
+30671,R,0x100,3,476124,throttle,27.8,ok cnt=97
+30681,R,0x555,1,a5,noise,a5,ok
+30713,R,0x100,3,476203,throttle,27.8,ok cnt=98
+30737,R,0x200,2,011a,temperature,28.2,ok
+30763,R,0x100,3,47631e,throttle,27.8,ok cnt=99
+30773,R,0x555,1,a5,noise,a5,ok
+30813,R,0x100,3,47644d,throttle,27.8,ok cnt=100
+30837,R,0x200,2,0119,temperature,28.1,ok
+30863,R,0x100,3,476550,throttle,27.8,ok cnt=101
+30872,R,0x555,1,a5,noise,a5,ok
+30911,R,0x100,3,476677,throttle,27.8,ok cnt=102
+30936,R,0x200,2,0118,temperature,28.0,ok
+30961,R,0x100,3,47676a,throttle,27.8,ok cnt=103
+30971,R,0x555,1,a5,noise,a5,ok
+31012,R,0x100,3,4768d1,throttle,27.8,ok cnt=104
+31037,R,0x200,2,0117,temperature,27.9,ok
+31062,R,0x100,3,4769cc,throttle,27.8,ok cnt=105
+31072,R,0x555,1,a5,noise,a5,ok
+31120,R,0x100,3,476aeb,throttle,27.8,ok cnt=106
+31144,R,0x200,2,0116,temperature,27.8,ok
+31169,R,0x100,3,476bf6,throttle,27.8,ok cnt=107
+31178,R,0x555,1,a5,noise,a5,ok
+31211,R,0x100,3,476ca5,throttle,27.8,ok cnt=108
+31236,R,0x200,2,0115,temperature,27.7,ok
+31261,R,0x100,3,476db8,throttle,27.8,ok cnt=109
+31270,R,0x555,1,a5,noise,a5,ok
+31312,R,0x100,3,476e9f,throttle,27.8,ok cnt=110
+31336,R,0x200,2,0114,temperature,27.6,ok
+31362,R,0x100,3,476f82,throttle,27.8,ok cnt=111
+31372,R,0x555,1,a5,noise,a5,ok
+31412,R,0x100,3,4770f4,throttle,27.8,ok cnt=112
+31436,R,0x200,2,0113,temperature,27.5,ok
+31462,R,0x100,3,4771e9,throttle,27.8,ok cnt=113
+31471,R,0x555,1,a5,noise,a5,ok
+31511,R,0x100,3,4772ce,throttle,27.8,ok cnt=114
+31536,R,0x200,2,0112,temperature,27.4,ok
+31561,R,0x100,3,4773d3,throttle,27.8,ok cnt=115
+31571,R,0x555,1,a5,noise,a5,ok
+31619,R,0x100,3,477480,throttle,27.8,ok cnt=116
+31643,R,0x200,2,0111,temperature,27.3,ok
+31669,R,0x100,3,47759d,throttle,27.8,ok cnt=117
+31677,R,0x555,1,a5,noise,a5,ok
+31712,R,0x100,3,4776ba,throttle,27.8,ok cnt=118
+31736,R,0x200,2,0110,temperature,27.2,ok
+31761,R,0x100,3,4777a7,throttle,27.8,ok cnt=119
+31770,R,0x555,1,a5,noise,a5,ok
+31812,R,0x100,3,47781c,throttle,27.8,ok cnt=120
+31837,R,0x200,2,010f,temperature,27.1,ok
+31862,R,0x100,3,477901,throttle,27.8,ok cnt=121
+31872,R,0x555,1,a5,noise,a5,ok
+31912,R,0x100,3,477a26,throttle,27.8,ok cnt=122
+31936,R,0x200,2,010e,temperature,27.0,ok
+31962,R,0x100,3,477b3b,throttle,27.8,ok cnt=123
+31972,R,0x555,1,a5,noise,a5,ok
+32012,R,0x100,3,477c68,throttle,27.8,ok cnt=124
+32036,R,0x200,2,010d,temperature,26.9,ok
+32061,R,0x100,3,477d75,throttle,27.8,ok cnt=125
+32071,R,0x555,1,a5,noise,a5,ok
+32119,R,0x100,3,477e52,throttle,27.8,ok cnt=126
+32143,R,0x200,2,010c,temperature,26.8,ok
+32169,R,0x100,3,477f4f,throttle,27.8,ok cnt=127
+32178,R,0x555,1,a5,noise,a5,ok
+32212,R,0x100,3,47808b,throttle,27.8,ok cnt=128
+32236,R,0x200,2,010b,temperature,26.7,ok
+32262,R,0x100,3,478196,throttle,27.8,ok cnt=129
+32270,R,0x555,1,a5,noise,a5,ok
+32312,R,0x100,3,4782b1,throttle,27.8,ok cnt=130
+32336,R,0x200,2,010a,temperature,26.6,ok
+32361,R,0x100,3,4783ac,throttle,27.8,ok cnt=131
+32371,R,0x555,1,a5,noise,a5,ok
+32412,R,0x100,3,4784ff,throttle,27.8,ok cnt=132
+32437,R,0x200,2,0109,temperature,26.5,ok
+32462,R,0x100,3,4785e2,throttle,27.8,ok cnt=133
+32472,R,0x555,1,a5,noise,a5,ok
+32512,R,0x100,3,4786c5,throttle,27.8,ok cnt=134
+32536,R,0x200,2,0108,temperature,26.4,ok
+32562,R,0x100,3,4787d8,throttle,27.8,ok cnt=135
+32571,R,0x555,1,a5,noise,a5,ok
+32616,R,0x100,3,478863,throttle,27.8,ok cnt=136
+32642,R,0x200,2,0107,temperature,26.3,ok
+32667,R,0x100,3,47897e,throttle,27.8,ok cnt=137
+32676,R,0x555,1,a5,noise,a5,ok
+32712,R,0x100,3,478a59,throttle,27.8,ok cnt=138
+32737,R,0x200,2,0106,temperature,26.2,ok
+32762,R,0x100,3,478b44,throttle,27.8,ok cnt=139
+32771,R,0x555,1,a5,noise,a5,ok
+32812,R,0x100,3,478c17,throttle,27.8,ok cnt=140
+32836,R,0x200,2,0105,temperature,26.1,ok
+32862,R,0x100,3,478d0a,throttle,27.8,ok cnt=141
+32871,R,0x555,1,a5,noise,a5,ok
+32911,R,0x100,3,478e2d,throttle,27.8,ok cnt=142
+32936,R,0x200,2,0104,temperature,26.0,ok
+32961,R,0x100,3,478f30,throttle,27.8,ok cnt=143
+32971,R,0x555,1,a5,noise,a5,ok
+33012,R,0x100,3,479046,throttle,27.8,ok cnt=144
+33037,R,0x200,2,0103,temperature,25.9,ok
+33062,R,0x100,3,47915b,throttle,27.8,ok cnt=145
+33072,R,0x555,1,a5,noise,a5,ok
+33117,R,0x100,3,47927c,throttle,27.8,ok cnt=146
+33141,R,0x200,2,0102,temperature,25.8,ok
+33166,R,0x100,3,479361,throttle,27.8,ok cnt=147
+33175,R,0x555,1,a5,noise,a5,ok
+33212,R,0x100,3,479432,throttle,27.8,ok cnt=148
+33237,R,0x200,2,0101,temperature,25.7,ok
+33262,R,0x100,3,47952f,throttle,27.8,ok cnt=149
+33271,R,0x555,1,a5,noise,a5,ok
+33312,R,0x100,3,479608,throttle,27.8,ok cnt=150
+33336,R,0x200,2,0100,temperature,25.6,ok
+33362,R,0x100,3,479715,throttle,27.8,ok cnt=151
+33371,R,0x555,1,a5,noise,a5,ok
+33412,R,0x100,3,4798ae,throttle,27.8,ok cnt=152
+33436,R,0x200,2,00ff,temperature,25.5,ok
+33462,R,0x100,3,4799b3,throttle,27.8,ok cnt=153
+33471,R,0x555,1,a5,noise,a5,ok
+33511,R,0x100,3,479a94,throttle,27.8,ok cnt=154
+33536,R,0x200,2,00fe,temperature,25.4,ok
+33561,R,0x100,3,479b89,throttle,27.8,ok cnt=155
+33571,R,0x555,1,a5,noise,a5,ok
+33615,R,0x100,3,479cda,throttle,27.8,ok cnt=156
+33639,R,0x200,2,00fd,temperature,25.3,ok
+33665,R,0x100,3,479dc7,throttle,27.8,ok cnt=157
+33675,R,0x555,1,a5,noise,a5,ok
+33713,R,0x100,3,479ee0,throttle,27.8,ok cnt=158
+33737,R,0x200,2,00fc,temperature,25.2,ok
+33762,R,0x100,3,479ffd,throttle,27.8,ok cnt=159
+33771,R,0x555,1,a5,noise,a5,ok
+33811,R,0x100,3,47a00c,throttle,27.8,ok cnt=160
+33836,R,0x200,2,00fb,temperature,25.1,ok
+33861,R,0x100,3,47a111,throttle,27.8,ok cnt=161
+33871,R,0x555,1,a5,noise,a5,ok
+33912,R,0x100,3,47a236,throttle,27.8,ok cnt=162
+33936,R,0x200,2,00fa,temperature,25.0,ok
+33962,R,0x100,3,47a32b,throttle,27.8,ok cnt=163
+33972,R,0x555,1,a5,noise,a5,ok
+34012,R,0x100,3,47a478,throttle,27.8,ok cnt=164
+34036,R,0x200,2,00f9,temperature,24.9,ok
+34061,R,0x100,3,47a565,throttle,27.8,ok cnt=165
+34071,R,0x555,1,a5,noise,a5,ok
+34116,R,0x100,3,47a642,throttle,27.8,ok cnt=166
+34141,R,0x200,2,00f8,temperature,24.8,ok
+34166,R,0x100,3,47a75f,throttle,27.8,ok cnt=167
+34175,R,0x555,1,a5,noise,a5,ok
+34212,R,0x100,3,47a8e4,throttle,27.8,ok cnt=168
+34236,R,0x200,2,00f7,temperature,24.7,ok
+34262,R,0x100,3,47a9f9,throttle,27.8,ok cnt=169
+34271,R,0x555,1,a5,noise,a5,ok
+34312,R,0x100,3,47aade,throttle,27.8,ok cnt=170
+34336,R,0x200,2,00f6,temperature,24.6,ok
+34361,R,0x100,3,47abc3,throttle,27.8,ok cnt=171
+34371,R,0x555,1,a5,noise,a5,ok
+34412,R,0x100,3,47ac90,throttle,27.8,ok cnt=172
+34437,R,0x200,2,00f5,temperature,24.5,ok
+34462,R,0x100,3,47ad8d,throttle,27.8,ok cnt=173
+34472,R,0x555,1,a5,noise,a5,ok
+34512,R,0x100,3,47aeaa,throttle,27.8,ok cnt=174
+34536,R,0x200,2,00f4,temperature,24.4,ok
+34562,R,0x100,3,47afb7,throttle,27.8,ok cnt=175
+34571,R,0x555,1,a5,noise,a5,ok
+34613,R,0x100,3,47b0c1,throttle,27.8,ok cnt=176
+34639,R,0x200,2,00f3,temperature,24.3,ok
+34664,R,0x100,3,47b1dc,throttle,27.8,ok cnt=177
+34673,R,0x555,1,a5,noise,a5,ok
+34712,R,0x100,3,47b2fb,throttle,27.8,ok cnt=178
+34737,R,0x200,2,00f2,temperature,24.2,ok
+34762,R,0x100,3,47b3e6,throttle,27.8,ok cnt=179
+34771,R,0x555,1,a5,noise,a5,ok
+34812,R,0x100,3,47b4b5,throttle,27.8,ok cnt=180
+34836,R,0x200,2,00f1,temperature,24.1,ok
+34862,R,0x100,3,47b5a8,throttle,27.8,ok cnt=181
+34871,R,0x555,1,a5,noise,a5,ok
+34912,R,0x100,3,47b68f,throttle,27.8,ok cnt=182
+34936,R,0x200,2,00f0,temperature,24.0,ok
+34961,R,0x100,3,47b792,throttle,27.8,ok cnt=183
+34971,R,0x555,1,a5,noise,a5,ok
+35012,R,0x100,3,47b829,throttle,27.8,ok cnt=184
+35037,R,0x200,2,00ef,temperature,23.9,ok
+35062,R,0x100,3,47b934,throttle,27.8,ok cnt=185
+35072,R,0x555,1,a5,noise,a5,ok
+35113,R,0x100,3,47ba13,throttle,27.8,ok cnt=186
+35137,R,0x200,2,00ee,temperature,23.8,ok
+35163,R,0x100,3,47bb0e,throttle,27.8,ok cnt=187
+35172,R,0x555,1,a5,noise,a5,ok
+35211,R,0x100,3,47bc5d,throttle,27.8,ok cnt=188
+35237,R,0x200,2,00ed,temperature,23.7,ok
+35261,R,0x100,3,47bd40,throttle,27.8,ok cnt=189
+35271,R,0x555,1,a5,noise,a5,ok
+35312,R,0x100,3,47be67,throttle,27.8,ok cnt=190
+35337,R,0x200,2,00ec,temperature,23.6,ok
+35362,R,0x100,3,47bf7a,throttle,27.8,ok cnt=191
+35371,R,0x555,1,a5,noise,a5,ok
+35412,R,0x100,3,47c098,throttle,27.8,ok cnt=192
+35436,R,0x200,2,00eb,temperature,23.5,ok
+35462,R,0x100,3,47c185,throttle,27.8,ok cnt=193
+35470,R,0x555,1,a5,noise,a5,ok
+35511,R,0x100,3,47c2a2,throttle,27.8,ok cnt=194
+35536,R,0x200,2,00ea,temperature,23.4,ok
+35561,R,0x100,3,47c3bf,throttle,27.8,ok cnt=195
+35571,R,0x555,1,a5,noise,a5,ok
+35613,R,0x100,3,47c4ec,throttle,27.8,ok cnt=196
+35637,R,0x200,2,00e9,temperature,23.3,ok
+35663,R,0x100,3,47c5f1,throttle,27.8,ok cnt=197
+35673,R,0x555,1,a5,noise,a5,ok
+35712,R,0x100,3,47c6d6,throttle,27.8,ok cnt=198
+35736,R,0x200,2,00e8,temperature,23.2,ok
+35762,R,0x100,3,47c7cb,throttle,27.8,ok cnt=199
+35771,R,0x555,1,a5,noise,a5,ok
+35811,R,0x100,3,47c870,throttle,27.8,ok cnt=200
+35837,R,0x200,2,00e7,temperature,23.1,ok
+35862,R,0x100,3,47c96d,throttle,27.8,ok cnt=201
+35871,R,0x555,1,a5,noise,a5,ok
+35912,R,0x100,3,47ca4a,throttle,27.8,ok cnt=202
+35936,R,0x200,2,00e6,temperature,23.0,ok
+35962,R,0x100,3,47cb57,throttle,27.8,ok cnt=203
+35971,R,0x555,1,a5,noise,a5,ok
+36012,R,0x100,3,47cc04,throttle,27.8,ok cnt=204
+36036,R,0x200,2,00e5,temperature,22.9,ok
+36062,R,0x100,3,47cd19,throttle,27.8,ok cnt=205
+36071,R,0x555,1,a5,noise,a5,ok
+36111,R,0x100,3,47ce3e,throttle,27.8,ok cnt=206
+36136,R,0x200,2,00e4,temperature,22.8,ok
+36161,R,0x100,3,47cf23,throttle,27.8,ok cnt=207
+36171,R,0x555,1,a5,noise,a5,ok
+36212,R,0x100,3,47d055,throttle,27.8,ok cnt=208
+36236,R,0x200,2,00e3,temperature,22.7,ok
+36262,R,0x100,3,47d148,throttle,27.8,ok cnt=209
+36272,R,0x555,1,a5,noise,a5,ok
+36313,R,0x100,3,47d26f,throttle,27.8,ok cnt=210
+36337,R,0x200,2,00e2,temperature,22.6,ok
+36362,R,0x100,3,47d372,throttle,27.8,ok cnt=211
+36371,R,0x555,1,a5,noise,a5,ok
+36411,R,0x100,3,47d421,throttle,27.8,ok cnt=212
+36436,R,0x200,2,00e1,temperature,22.5,ok
+36461,R,0x100,3,47d53c,throttle,27.8,ok cnt=213
+36470,R,0x555,1,a5,noise,a5,ok
+36512,R,0x100,3,47d61b,throttle,27.8,ok cnt=214
+36536,R,0x200,2,00e0,temperature,22.4,ok
+36562,R,0x100,3,47d706,throttle,27.8,ok cnt=215
+36572,R,0x555,1,a5,noise,a5,ok
+36612,R,0x100,3,47d8bd,throttle,27.8,ok cnt=216
+36636,R,0x200,2,00df,temperature,22.3,ok
+36661,R,0x100,3,47d9a0,throttle,27.8,ok cnt=217
+36671,R,0x555,1,a5,noise,a5,ok
+36712,R,0x100,3,47da87,throttle,27.8,ok cnt=218
+36737,R,0x200,2,00de,temperature,22.2,ok
+36762,R,0x100,3,47db9a,throttle,27.8,ok cnt=219
+36772,R,0x555,1,a5,noise,a5,ok
+36812,R,0x100,3,47dcc9,throttle,27.8,ok cnt=220
+36836,R,0x200,2,00dd,temperature,22.1,ok
+36863,R,0x100,3,47ddd4,throttle,27.8,ok cnt=221
+36871,R,0x555,1,a5,noise,a5,ok
+36912,R,0x100,3,47def3,throttle,27.8,ok cnt=222
+36936,R,0x200,2,00dc,temperature,22.0,ok
+36961,R,0x100,3,47dfee,throttle,27.8,ok cnt=223
+36970,R,0x555,1,a5,noise,a5,ok
+37012,R,0x100,3,47e01f,throttle,27.8,ok cnt=224
+37037,R,0x200,2,00db,temperature,21.9,ok
+37062,R,0x100,3,47e102,throttle,27.8,ok cnt=225
+37071,R,0x555,1,a5,noise,a5,ok
+37112,R,0x100,3,47e225,throttle,27.8,ok cnt=226
+37136,R,0x200,2,00da,temperature,21.8,ok
+37162,R,0x100,3,47e338,throttle,27.8,ok cnt=227
+37171,R,0x555,1,a5,noise,a5,ok
+37212,R,0x100,3,47e46b,throttle,27.8,ok cnt=228
+37236,R,0x200,2,00d9,temperature,21.7,ok
+37261,R,0x100,3,47e576,throttle,27.8,ok cnt=229
+37271,R,0x555,1,a5,noise,a5,ok
+37312,R,0x100,3,47e651,throttle,27.8,ok cnt=230
+37337,R,0x200,2,00d8,temperature,21.6,ok
+37362,R,0x100,3,47e74c,throttle,27.8,ok cnt=231
+37372,R,0x555,1,a5,noise,a5,ok
+37413,R,0x100,3,47e8f7,throttle,27.8,ok cnt=232
+37437,R,0x200,2,00d7,temperature,21.5,ok
+37463,R,0x100,3,47e9ea,throttle,27.8,ok cnt=233
+37471,R,0x555,1,a5,noise,a5,ok
+37511,R,0x100,3,47eacd,throttle,27.8,ok cnt=234
+37536,R,0x200,2,00d6,temperature,21.4,ok
+37561,R,0x100,3,47ebd0,throttle,27.8,ok cnt=235
+37570,R,0x555,1,a5,noise,a5,ok
+37612,R,0x100,3,47ec83,throttle,27.8,ok cnt=236
+37637,R,0x200,2,00d5,temperature,21.3,ok
+37662,R,0x100,3,47ed9e,throttle,27.8,ok cnt=237
+37672,R,0x555,1,a5,noise,a5,ok
+37712,R,0x100,3,47eeb9,throttle,27.8,ok cnt=238
+37736,R,0x200,2,00d4,temperature,21.2,ok
+37762,R,0x100,3,47efa4,throttle,27.8,ok cnt=239
+37771,R,0x555,1,a5,noise,a5,ok
+37811,R,0x100,3,47f0d2,throttle,27.8,ok cnt=240
+37836,R,0x200,2,00d3,temperature,21.1,ok
+37861,R,0x100,3,47f1cf,throttle,27.8,ok cnt=241
+37871,R,0x555,1,a5,noise,a5,ok
+37912,R,0x100,3,47f2e8,throttle,27.8,ok cnt=242
+37936,R,0x200,2,00d2,temperature,21.0,ok
+37962,R,0x100,3,47f3f5,throttle,27.8,ok cnt=243
+37972,R,0x555,1,a5,noise,a5,ok
+38013,R,0x100,3,47f4a6,throttle,27.8,ok cnt=244
+38037,R,0x200,2,00d1,temperature,20.9,ok
+38063,R,0x100,3,47f5bb,throttle,27.8,ok cnt=245
+38071,R,0x555,1,a5,noise,a5,ok
+38111,R,0x100,3,47f69c,throttle,27.8,ok cnt=246
+38136,R,0x200,2,00d0,temperature,20.8,ok
+38161,R,0x100,3,47f781,throttle,27.8,ok cnt=247
+38170,R,0x555,1,a5,noise,a5,ok
+38212,R,0x100,3,47f83a,throttle,27.8,ok cnt=248
+38236,R,0x200,2,00cf,temperature,20.7,ok
+38262,R,0x100,3,47f927,throttle,27.8,ok cnt=249
+38272,R,0x555,1,a5,noise,a5,ok
+38312,R,0x100,3,47fa00,throttle,27.8,ok cnt=250
+38336,R,0x200,2,00ce,temperature,20.6,ok
+38362,R,0x100,3,47fb1d,throttle,27.8,ok cnt=251
+38371,R,0x555,1,a5,noise,a5,ok
+38411,R,0x100,3,47fc4e,throttle,27.8,ok cnt=252
+38436,R,0x200,2,00cd,temperature,20.5,ok
+38461,R,0x100,3,47fd53,throttle,27.8,ok cnt=253
+38471,R,0x555,1,a5,noise,a5,ok
+38512,R,0x100,3,47fe74,throttle,27.8,ok cnt=254
+38537,R,0x200,2,00cc,temperature,20.4,ok
+38563,R,0x100,3,47ff69,throttle,27.8,ok cnt=255
+38572,R,0x555,1,a5,noise,a5,ok
+38612,R,0x100,3,4700ad,throttle,27.8,ok cnt=0
+38636,R,0x200,2,00cb,temperature,20.3,ok
+38661,R,0x100,3,4701b0,throttle,27.8,ok cnt=1
+38670,R,0x555,1,a5,noise,a5,ok
+38711,R,0x100,3,470297,throttle,27.8,ok cnt=2
+38736,R,0x200,2,00ca,temperature,20.2,ok
+38761,R,0x100,3,47038a,throttle,27.8,ok cnt=3
+38770,R,0x555,1,a5,noise,a5,ok
+38812,R,0x100,3,4704d9,throttle,27.8,ok cnt=4
+38836,R,0x200,2,00c9,temperature,20.1,ok
+38862,R,0x100,3,4705c4,throttle,27.8,ok cnt=5
+38872,R,0x555,1,a5,noise,a5,ok
+38912,R,0x100,3,4706e3,throttle,27.8,ok cnt=6
+38936,R,0x200,2,00c8,temperature,20.0,ok
+38961,R,0x100,3,4707fe,throttle,27.8,ok cnt=7
+38971,R,0x555,1,a5,noise,a5,ok
+39012,R,0x100,3,470845,throttle,27.8,ok cnt=8
+39037,R,0x200,2,00c8,temperature,20.0,ok
+39062,R,0x100,3,470958,throttle,27.8,ok cnt=9
+39072,R,0x555,1,a5,noise,a5,ok
+39112,R,0x100,3,470a7f,throttle,27.8,ok cnt=10
+39137,R,0x200,2,00c9,temperature,20.1,ok
+39163,R,0x100,3,470b62,throttle,27.8,ok cnt=11
+39171,R,0x555,1,a5,noise,a5,ok
+39212,R,0x100,3,470c31,throttle,27.8,ok cnt=12
+39236,R,0x200,2,00ca,temperature,20.2,ok
+39261,R,0x100,3,470d2c,throttle,27.8,ok cnt=13
+39270,R,0x555,1,a5,noise,a5,ok
+39312,R,0x100,3,470e0b,throttle,27.8,ok cnt=14
+39337,R,0x200,2,00cb,temperature,20.3,ok
+39362,R,0x100,3,470f16,throttle,27.8,ok cnt=15
+39372,R,0x555,1,a5,noise,a5,ok
+39412,R,0x100,3,471060,throttle,27.8,ok cnt=16
+39436,R,0x200,2,00cc,temperature,20.4,ok
+39462,R,0x100,3,47117d,throttle,27.8,ok cnt=17
+39471,R,0x555,1,a5,noise,a5,ok
+39512,R,0x100,3,47125a,throttle,27.8,ok cnt=18
+39536,R,0x200,2,00cd,temperature,20.5,ok
+39561,R,0x100,3,471347,throttle,27.8,ok cnt=19
+39571,R,0x555,1,a5,noise,a5,ok
+39612,R,0x100,3,471414,throttle,27.8,ok cnt=20
+39638,R,0x200,2,00ce,temperature,20.6,ok
+39663,R,0x100,3,471509,throttle,27.8,ok cnt=21
+39672,R,0x555,1,a5,noise,a5,ok
+39712,R,0x100,3,47162e,throttle,27.8,ok cnt=22
+39736,R,0x200,2,00cf,temperature,20.7,ok
+39762,R,0x100,3,471733,throttle,27.8,ok cnt=23
+39770,R,0x555,1,a5,noise,a5,ok
+39811,R,0x100,3,471888,throttle,27.8,ok cnt=24
+39836,R,0x200,2,00d0,temperature,20.8,ok
+39861,R,0x100,3,471995,throttle,27.8,ok cnt=25
+39871,R,0x555,1,a5,noise,a5,ok
+39912,R,0x100,3,471ab2,throttle,27.8,ok cnt=26
+39937,R,0x200,2,00d1,temperature,20.9,ok
+39962,R,0x100,3,471baf,throttle,27.8,ok cnt=27
+39972,R,0x555,1,a5,noise,a5,ok
+40012,R,0x100,3,471cfc,throttle,27.8,ok cnt=28
+40036,R,0x200,2,00d2,temperature,21.0,ok
+40062,R,0x100,3,471de1,throttle,27.8,ok cnt=29
+40071,R,0x555,1,a5,noise,a5,ok
+40111,R,0x100,3,471ec6,throttle,27.8,ok cnt=30
+40136,R,0x200,2,00d3,temperature,21.1,ok
+40161,R,0x100,3,471fdb,throttle,27.8,ok cnt=31
+40170,R,0x555,1,a5,noise,a5,ok
+40212,R,0x100,3,47202a,throttle,27.8,ok cnt=32
+40236,R,0x200,2,00d4,temperature,21.2,ok
+40262,R,0x100,3,472137,throttle,27.8,ok cnt=33
+40272,R,0x555,1,a5,noise,a5,ok
+40312,R,0x100,3,472210,throttle,27.8,ok cnt=34
+40336,R,0x200,2,00d5,temperature,21.3,ok
+40362,R,0x100,3,47230d,throttle,27.8,ok cnt=35
+40371,R,0x555,1,a5,noise,a5,ok
+40411,R,0x100,3,47245e,throttle,27.8,ok cnt=36
+40436,R,0x200,2,00d6,temperature,21.4,ok
+40461,R,0x100,3,472543,throttle,27.8,ok cnt=37
+40471,R,0x555,1,a5,noise,a5,ok
+40512,R,0x100,3,472664,throttle,27.8,ok cnt=38
+40536,R,0x200,2,00d7,temperature,21.5,ok
+40562,R,0x100,3,472779,throttle,27.8,ok cnt=39
+40571,R,0x555,1,a5,noise,a5,ok
+40612,R,0x100,3,4728c2,throttle,27.8,ok cnt=40
+40636,R,0x200,2,00d8,temperature,21.6,ok
+40662,R,0x100,3,4729df,throttle,27.8,ok cnt=41
+40671,R,0x555,1,a5,noise,a5,ok
+40711,R,0x100,3,472af8,throttle,27.8,ok cnt=42
+40736,R,0x200,2,00d9,temperature,21.7,ok
+40761,R,0x100,3,472be5,throttle,27.8,ok cnt=43
+40771,R,0x555,1,a5,noise,a5,ok
+40812,R,0x100,3,472cb6,throttle,27.8,ok cnt=44
+40836,R,0x200,2,00da,temperature,21.8,ok
+40862,R,0x100,3,472dab,throttle,27.8,ok cnt=45
+40872,R,0x555,1,a5,noise,a5,ok
+40913,R,0x100,3,472e8c,throttle,27.8,ok cnt=46
+40937,R,0x200,2,00db,temperature,21.9,ok
+40962,R,0x100,3,472f91,throttle,27.8,ok cnt=47
+40971,R,0x555,1,a5,noise,a5,ok
+41011,R,0x100,3,4730e7,throttle,27.8,ok cnt=48
+41036,R,0x200,2,00dc,temperature,22.0,ok
+41061,R,0x100,3,4731fa,throttle,27.8,ok cnt=49
+41070,R,0x555,1,a5,noise,a5,ok
+41112,R,0x100,3,4732dd,throttle,27.8,ok cnt=50
+41136,R,0x200,2,00dd,temperature,22.1,ok
+41162,R,0x100,3,4733c0,throttle,27.8,ok cnt=51
+41172,R,0x555,1,a5,noise,a5,ok
+41212,R,0x100,3,473493,throttle,27.8,ok cnt=52
+41236,R,0x200,2,00de,temperature,22.2,ok
+41261,R,0x100,3,47358e,throttle,27.8,ok cnt=53
+41271,R,0x555,1,a5,noise,a5,ok
+41312,R,0x100,3,4736a9,throttle,27.8,ok cnt=54
+41337,R,0x200,2,00df,temperature,22.3,ok
+41362,R,0x100,3,4737b4,throttle,27.8,ok cnt=55
+41372,R,0x555,1,a5,noise,a5,ok
+41412,R,0x100,3,47380f,throttle,27.8,ok cnt=56
+41436,R,0x200,2,00e0,temperature,22.4,ok
+41462,R,0x100,3,473912,throttle,27.8,ok cnt=57
+41471,R,0x555,1,a5,noise,a5,ok
+41512,R,0x100,3,473a35,throttle,27.8,ok cnt=58
+41536,R,0x200,2,00e1,temperature,22.5,ok
+41561,R,0x100,3,473b28,throttle,27.8,ok cnt=59
+41570,R,0x555,1,a5,noise,a5,ok
+41612,R,0x100,3,473c7b,throttle,27.8,ok cnt=60
+41637,R,0x200,2,00e2,temperature,22.6,ok
+41662,R,0x100,3,473d66,throttle,27.8,ok cnt=61
+41672,R,0x555,1,a5,noise,a5,ok
+41712,R,0x100,3,473e41,throttle,27.8,ok cnt=62
+41736,R,0x200,2,00e3,temperature,22.7,ok
+41762,R,0x100,3,473f5c,throttle,27.8,ok cnt=63
+41771,R,0x555,1,a5,noise,a5,ok
+41812,R,0x100,3,4740be,throttle,27.8,ok cnt=64
+41836,R,0x200,2,00e4,temperature,22.8,ok
+41861,R,0x100,3,4741a3,throttle,27.8,ok cnt=65
+41871,R,0x555,1,a5,noise,a5,ok
+41912,R,0x100,3,474284,throttle,27.8,ok cnt=66
+41937,R,0x200,2,00e5,temperature,22.9,ok
+41962,R,0x100,3,474399,throttle,27.8,ok cnt=67
+41971,R,0x555,1,a5,noise,a5,ok
+42012,R,0x100,3,4744ca,throttle,27.8,ok cnt=68
+42036,R,0x200,2,00e6,temperature,23.0,ok
+42062,R,0x100,3,4745d7,throttle,27.8,ok cnt=69
+42071,R,0x555,1,a5,noise,a5,ok
+42112,R,0x100,3,4746f0,throttle,27.8,ok cnt=70
+42136,R,0x200,2,00e7,temperature,23.1,ok
+42161,R,0x100,3,4747ed,throttle,27.8,ok cnt=71
+42171,R,0x555,1,a5,noise,a5,ok
+42212,R,0x100,3,474856,throttle,27.8,ok cnt=72
+42238,R,0x200,2,00e8,temperature,23.2,ok
+42263,R,0x100,3,47494b,throttle,27.8,ok cnt=73
+42272,R,0x555,1,a5,noise,a5,ok
+42312,R,0x100,3,474a6c,throttle,27.8,ok cnt=74
+42336,R,0x200,2,00e9,temperature,23.3,ok
+42362,R,0x100,3,474b71,throttle,27.8,ok cnt=75
+42370,R,0x555,1,a5,noise,a5,ok
+42411,R,0x100,3,474c22,throttle,27.8,ok cnt=76
+42436,R,0x200,2,00ea,temperature,23.4,ok
+42461,R,0x100,3,474d3f,throttle,27.8,ok cnt=77
+42471,R,0x555,1,a5,noise,a5,ok
+42512,R,0x100,3,474e18,throttle,27.8,ok cnt=78
+42537,R,0x200,2,00eb,temperature,23.5,ok
+42562,R,0x100,3,474f05,throttle,27.8,ok cnt=79
+42572,R,0x555,1,a5,noise,a5,ok
+42612,R,0x100,3,475073,throttle,27.8,ok cnt=80
+42636,R,0x200,2,00ec,temperature,23.6,ok
+42662,R,0x100,3,47516e,throttle,27.8,ok cnt=81
+42671,R,0x555,1,a5,noise,a5,ok
+42711,R,0x100,3,475249,throttle,27.8,ok cnt=82
+42736,R,0x200,2,00ed,temperature,23.7,ok
+42761,R,0x100,3,475354,throttle,27.8,ok cnt=83
+42770,R,0x555,1,a5,noise,a5,ok
+42812,R,0x100,3,475407,throttle,27.8,ok cnt=84
+42836,R,0x200,2,00ee,temperature,23.8,ok
+42862,R,0x100,3,47551a,throttle,27.8,ok cnt=85
+42872,R,0x555,1,a5,noise,a5,ok
+42912,R,0x100,3,47563d,throttle,27.8,ok cnt=86
+42936,R,0x200,2,00ef,temperature,23.9,ok
+42962,R,0x100,3,475720,throttle,27.8,ok cnt=87
+42971,R,0x555,1,a5,noise,a5,ok
+43011,R,0x100,3,47589b,throttle,27.8,ok cnt=88
+43036,R,0x200,2,00f0,temperature,24.0,ok
+43061,R,0x100,3,475986,throttle,27.8,ok cnt=89
+43071,R,0x555,1,a5,noise,a5,ok
+43112,R,0x100,3,475aa1,throttle,27.8,ok cnt=90
+43136,R,0x200,2,00f1,temperature,24.1,ok
+43162,R,0x100,3,475bbc,throttle,27.8,ok cnt=91
+43171,R,0x555,1,a5,noise,a5,ok
+43212,R,0x100,3,475cef,throttle,27.8,ok cnt=92
+43236,R,0x200,2,00f2,temperature,24.2,ok
+43262,R,0x100,3,475df2,throttle,27.8,ok cnt=93
+43271,R,0x555,1,a5,noise,a5,ok
+43311,R,0x100,3,475ed5,throttle,27.8,ok cnt=94
+43336,R,0x200,2,00f3,temperature,24.3,ok
+43361,R,0x100,3,475fc8,throttle,27.8,ok cnt=95
+43371,R,0x555,1,a5,noise,a5,ok
+43412,R,0x100,3,476039,throttle,27.8,ok cnt=96
+43436,R,0x200,2,00f4,temperature,24.4,ok
+43462,R,0x100,3,476124,throttle,27.8,ok cnt=97
+43472,R,0x555,1,a5,noise,a5,ok
+43512,R,0x100,3,476203,throttle,27.8,ok cnt=98
+43536,R,0x200,2,00f5,temperature,24.5,ok
+43561,R,0x100,3,47631e,throttle,27.8,ok cnt=99
+43570,R,0x555,1,a5,noise,a5,ok
+43611,R,0x100,3,47644d,throttle,27.8,ok cnt=100
+43636,R,0x200,2,00f6,temperature,24.6,ok
+43661,R,0x100,3,476550,throttle,27.8,ok cnt=101
+43671,R,0x555,1,a5,noise,a5,ok
+43712,R,0x100,3,476677,throttle,27.8,ok cnt=102
+43736,R,0x200,2,00f7,temperature,24.7,ok
+43762,R,0x100,3,47676a,throttle,27.8,ok cnt=103
+43772,R,0x555,1,a5,noise,a5,ok
+43812,R,0x100,3,4768d1,throttle,27.8,ok cnt=104
+43836,R,0x200,2,00f8,temperature,24.8,ok
+43861,R,0x100,3,4769cc,throttle,27.8,ok cnt=105
+43871,R,0x555,1,a5,noise,a5,ok
+43912,R,0x100,3,476aeb,throttle,27.8,ok cnt=106
+43938,R,0x200,2,00f9,temperature,24.9,ok
+43963,R,0x100,3,476bf6,throttle,27.8,ok cnt=107
+43972,R,0x555,1,a5,noise,a5,ok
+44012,R,0x100,3,476ca5,throttle,27.8,ok cnt=108
+44036,R,0x200,2,00fa,temperature,25.0,ok
+44062,R,0x100,3,476db8,throttle,27.8,ok cnt=109
+44072,R,0x555,1,a5,noise,a5,ok
+44112,R,0x100,3,476e9f,throttle,27.8,ok cnt=110
+44136,R,0x200,2,00fb,temperature,25.1,ok
+44161,R,0x100,3,476f82,throttle,27.8,ok cnt=111
+44171,R,0x555,1,a5,noise,a5,ok
+44212,R,0x100,3,4770f4,throttle,27.8,ok cnt=112
+44237,R,0x200,2,00fc,temperature,25.2,ok
+44262,R,0x100,3,4771e9,throttle,27.8,ok cnt=113
+44272,R,0x555,1,a5,noise,a5,ok
+44312,R,0x100,3,4772ce,throttle,27.8,ok cnt=114
+44337,R,0x200,2,00fd,temperature,25.3,ok
+44363,R,0x100,3,4773d3,throttle,27.8,ok cnt=115
+44371,R,0x555,1,a5,noise,a5,ok
+44412,R,0x100,3,477480,throttle,27.8,ok cnt=116
+44436,R,0x200,2,00fe,temperature,25.4,ok
+44461,R,0x100,3,47759d,throttle,27.8,ok cnt=117
+44470,R,0x555,1,a5,noise,a5,ok
+44512,R,0x100,3,4776ba,throttle,27.8,ok cnt=118
+44537,R,0x200,2,00ff,temperature,25.5,ok
+44562,R,0x100,3,4777a7,throttle,27.8,ok cnt=119
+44572,R,0x555,1,a5,noise,a5,ok
+44612,R,0x100,3,47781c,throttle,27.8,ok cnt=120
+44636,R,0x200,2,0100,temperature,25.6,ok
+44662,R,0x100,3,477901,throttle,27.8,ok cnt=121
+44671,R,0x555,1,a5,noise,a5,ok
+44711,R,0x100,3,477a26,throttle,27.8,ok cnt=122
+44736,R,0x200,2,0101,temperature,25.7,ok
+44761,R,0x100,3,477b3b,throttle,27.8,ok cnt=123
+44771,R,0x555,1,a5,noise,a5,ok
+44813,R,0x100,3,477c68,throttle,27.8,ok cnt=124
+44838,R,0x200,2,0102,temperature,25.8,ok
+44863,R,0x100,3,477d75,throttle,27.8,ok cnt=125
+44872,R,0x555,1,a5,noise,a5,ok
+44912,R,0x100,3,477e52,throttle,27.8,ok cnt=126
+44936,R,0x200,2,0103,temperature,25.9,ok
+44962,R,0x100,3,477f4f,throttle,27.8,ok cnt=127
+44970,R,0x555,1,a5,noise,a5,ok
+45011,R,0x100,3,47808b,throttle,27.8,ok cnt=128
+45036,R,0x200,2,0104,temperature,26.0,ok
+45061,R,0x100,3,478196,throttle,27.8,ok cnt=129
+45071,R,0x555,1,a5,noise,a5,ok
+45112,R,0x100,3,4782b1,throttle,27.8,ok cnt=130
+45137,R,0x200,2,0105,temperature,26.1,ok
+45162,R,0x100,3,4783ac,throttle,27.8,ok cnt=131
+45172,R,0x555,1,a5,noise,a5,ok
+45213,R,0x100,3,4784ff,throttle,27.8,ok cnt=132
+45237,R,0x200,2,0106,temperature,26.2,ok
+45263,R,0x100,3,4785e2,throttle,27.8,ok cnt=133
+45271,R,0x555,1,a5,noise,a5,ok
+45311,R,0x100,3,4786c5,throttle,27.8,ok cnt=134
+45336,R,0x200,2,0107,temperature,26.3,ok
+45361,R,0x100,3,4787d8,throttle,27.8,ok cnt=135
+45370,R,0x555,1,a5,noise,a5,ok
+45412,R,0x100,3,478863,throttle,27.8,ok cnt=136
+45436,R,0x200,2,0108,temperature,26.4,ok
+45462,R,0x100,3,47897e,throttle,27.8,ok cnt=137
+45472,R,0x555,1,a5,noise,a5,ok
+45512,R,0x100,3,478a59,throttle,27.8,ok cnt=138
+45536,R,0x200,2,0109,temperature,26.5,ok
+45562,R,0x100,3,478b44,throttle,27.8,ok cnt=139
+45571,R,0x555,1,a5,noise,a5,ok
+45611,R,0x100,3,478c17,throttle,27.8,ok cnt=140
+45636,R,0x200,2,010a,temperature,26.6,ok
+45661,R,0x100,3,478d0a,throttle,27.8,ok cnt=141
+45671,R,0x555,1,a5,noise,a5,ok
+45712,R,0x100,3,478e2d,throttle,27.8,ok cnt=142
+45736,R,0x200,2,010b,temperature,26.7,ok
+45762,R,0x100,3,478f30,throttle,27.8,ok cnt=143
+45771,R,0x555,1,a5,noise,a5,ok
+45812,R,0x100,3,479046,throttle,27.8,ok cnt=144
+45836,R,0x200,2,010c,temperature,26.8,ok
+45862,R,0x100,3,47915b,throttle,27.8,ok cnt=145
+45871,R,0x555,1,a5,noise,a5,ok
+45911,R,0x100,3,47927c,throttle,27.8,ok cnt=146
+45936,R,0x200,2,010d,temperature,26.9,ok
+45961,R,0x100,3,479361,throttle,27.8,ok cnt=147
+45971,R,0x555,1,a5,noise,a5,ok
+46012,R,0x100,3,479432,throttle,27.8,ok cnt=148
+46036,R,0x200,2,010e,temperature,27.0,ok
+46062,R,0x100,3,47952f,throttle,27.8,ok cnt=149
+46072,R,0x555,1,a5,noise,a5,ok
+46112,R,0x100,3,479608,throttle,27.8,ok cnt=150
+46137,R,0x200,2,010f,temperature,27.1,ok
+46162,R,0x100,3,479715,throttle,27.8,ok cnt=151
+46171,R,0x555,1,a5,noise,a5,ok
+46211,R,0x100,3,4798ae,throttle,27.8,ok cnt=152
+46236,R,0x200,2,0110,temperature,27.2,ok
+46261,R,0x100,3,4799b3,throttle,27.8,ok cnt=153
+46270,R,0x555,1,a5,noise,a5,ok
+46312,R,0x100,3,479a94,throttle,27.8,ok cnt=154
+46336,R,0x200,2,0111,temperature,27.3,ok
+46362,R,0x100,3,479b89,throttle,27.8,ok cnt=155
+46372,R,0x555,1,a5,noise,a5,ok
+46412,R,0x100,3,479cda,throttle,27.8,ok cnt=156
+46436,R,0x200,2,0112,temperature,27.4,ok
+46461,R,0x100,3,479dc7,throttle,27.8,ok cnt=157
+46471,R,0x555,1,a5,noise,a5,ok
+46512,R,0x100,3,479ee0,throttle,27.8,ok cnt=158
+46537,R,0x200,2,0113,temperature,27.5,ok
+46562,R,0x100,3,479ffd,throttle,27.8,ok cnt=159
+46572,R,0x555,1,a5,noise,a5,ok
+46612,R,0x100,3,47a00c,throttle,27.8,ok cnt=160
+46637,R,0x200,2,0114,temperature,27.6,ok
+46663,R,0x100,3,47a111,throttle,27.8,ok cnt=161
+46671,R,0x555,1,a5,noise,a5,ok
+46712,R,0x100,3,47a236,throttle,27.8,ok cnt=162
+46736,R,0x200,2,0115,temperature,27.7,ok
+46761,R,0x100,3,47a32b,throttle,27.8,ok cnt=163
+46770,R,0x555,1,a5,noise,a5,ok
+46812,R,0x100,3,47a478,throttle,27.8,ok cnt=164
+46837,R,0x200,2,0116,temperature,27.8,ok
+46862,R,0x100,3,47a565,throttle,27.8,ok cnt=165
+46872,R,0x555,1,a5,noise,a5,ok
+46912,R,0x100,3,47a642,throttle,27.8,ok cnt=166
+46936,R,0x200,2,0117,temperature,27.9,ok
+46962,R,0x100,3,47a75f,throttle,27.8,ok cnt=167
+46971,R,0x555,1,a5,noise,a5,ok
+47012,R,0x100,3,47a8e4,throttle,27.8,ok cnt=168
+47036,R,0x200,2,0118,temperature,28.0,ok
+47061,R,0x100,3,47a9f9,throttle,27.8,ok cnt=169
+47071,R,0x555,1,a5,noise,a5,ok
+47112,R,0x100,3,47aade,throttle,27.8,ok cnt=170
+47137,R,0x200,2,0119,temperature,28.1,ok
+47162,R,0x100,3,47abc3,throttle,27.8,ok cnt=171
+47171,R,0x555,1,a5,noise,a5,ok
+47212,R,0x100,3,47ac90,throttle,27.8,ok cnt=172
+47236,R,0x200,2,011a,temperature,28.2,ok
+47262,R,0x100,3,47ad8d,throttle,27.8,ok cnt=173
+47271,R,0x555,1,a5,noise,a5,ok
+47311,R,0x100,3,47aeaa,throttle,27.8,ok cnt=174
+47336,R,0x200,2,011b,temperature,28.3,ok
+47361,R,0x100,3,47afb7,throttle,27.8,ok cnt=175
+47371,R,0x555,1,a5,noise,a5,ok
+47412,R,0x100,3,47b0c1,throttle,27.8,ok cnt=176
+47437,R,0x200,2,011c,temperature,28.4,ok
+47462,R,0x100,3,47b1dc,throttle,27.8,ok cnt=177
+47472,R,0x555,1,a5,noise,a5,ok
+47512,R,0x100,3,47b2fb,throttle,27.8,ok cnt=178
+47537,R,0x200,2,011d,temperature,28.5,ok
+47563,R,0x100,3,47b3e6,throttle,27.8,ok cnt=179
+47571,R,0x555,1,a5,noise,a5,ok
+47611,R,0x100,3,47b4b5,throttle,27.8,ok cnt=180
+47636,R,0x200,2,011e,temperature,28.6,ok
+47661,R,0x100,3,47b5a8,throttle,27.8,ok cnt=181
+47670,R,0x555,1,a5,noise,a5,ok
+47712,R,0x100,3,47b68f,throttle,27.8,ok cnt=182
+47737,R,0x200,2,011f,temperature,28.7,ok
+47762,R,0x100,3,47b792,throttle,27.8,ok cnt=183
+47772,R,0x555,1,a5,noise,a5,ok
+47812,R,0x100,3,47b829,throttle,27.8,ok cnt=184
+47836,R,0x200,2,0120,temperature,28.8,ok
+47862,R,0x100,3,47b934,throttle,27.8,ok cnt=185
+47871,R,0x555,1,a5,noise,a5,ok
+47911,R,0x100,3,47ba13,throttle,27.8,ok cnt=186
+47936,R,0x200,2,0121,temperature,28.9,ok
+47961,R,0x100,3,47bb0e,throttle,27.8,ok cnt=187
+47971,R,0x555,1,a5,noise,a5,ok
+48013,R,0x100,3,47bc5d,throttle,27.8,ok cnt=188
+48037,R,0x200,2,0122,temperature,29.0,ok
+48063,R,0x100,3,47bd40,throttle,27.8,ok cnt=189
+48072,R,0x555,1,a5,noise,a5,ok
+48112,R,0x100,3,47be67,throttle,27.8,ok cnt=190
+48136,R,0x200,2,0123,temperature,29.1,ok
+48162,R,0x100,3,47bf7a,throttle,27.8,ok cnt=191
+48170,R,0x555,1,a5,noise,a5,ok
+48211,R,0x100,3,47c098,throttle,27.8,ok cnt=192
+48236,R,0x200,2,0124,temperature,29.2,ok
+48261,R,0x100,3,47c185,throttle,27.8,ok cnt=193
+48271,R,0x555,1,a5,noise,a5,ok
+48312,R,0x100,3,47c2a2,throttle,27.8,ok cnt=194
+48336,R,0x200,2,0125,temperature,29.3,ok
+48362,R,0x100,3,47c3bf,throttle,27.8,ok cnt=195
+48372,R,0x555,1,a5,noise,a5,ok
+48412,R,0x100,3,47c4ec,throttle,27.8,ok cnt=196
+48437,R,0x200,2,0126,temperature,29.4,ok
+48462,R,0x100,3,47c5f1,throttle,27.8,ok cnt=197
+48471,R,0x555,1,a5,noise,a5,ok
+48511,R,0x100,3,47c6d6,throttle,27.8,ok cnt=198
+48536,R,0x200,2,0127,temperature,29.5,ok
+48561,R,0x100,3,47c7cb,throttle,27.8,ok cnt=199
+48570,R,0x555,1,a5,noise,a5,ok
+48612,R,0x100,3,47c870,throttle,27.8,ok cnt=200
+48636,R,0x200,2,0128,temperature,29.6,ok
+48662,R,0x100,3,47c96d,throttle,27.8,ok cnt=201
+48672,R,0x555,1,a5,noise,a5,ok
+48712,R,0x100,3,47ca4a,throttle,27.8,ok cnt=202
+48736,R,0x200,2,0129,temperature,29.7,ok
+48761,R,0x100,3,47cb57,throttle,27.8,ok cnt=203
+48771,R,0x555,1,a5,noise,a5,ok
+48812,R,0x100,3,47cc04,throttle,27.8,ok cnt=204
+48837,R,0x200,2,012a,temperature,29.8,ok
+48862,R,0x100,3,47cd19,throttle,27.8,ok cnt=205
+48872,R,0x555,1,a5,noise,a5,ok
+48912,R,0x100,3,47ce3e,throttle,27.8,ok cnt=206
+48936,R,0x200,2,012b,temperature,29.9,ok
+48962,R,0x100,3,47cf23,throttle,27.8,ok cnt=207
+48971,R,0x555,1,a5,noise,a5,ok
+49012,R,0x100,3,47d055,throttle,27.8,ok cnt=208
+49036,R,0x200,2,012b,temperature,29.9,ok
+49061,R,0x100,3,47d148,throttle,27.8,ok cnt=209
+49071,R,0x555,1,a5,noise,a5,ok
+49112,R,0x100,3,47d26f,throttle,27.8,ok cnt=210
+49137,R,0x200,2,012a,temperature,29.8,ok
+49162,R,0x100,3,47d372,throttle,27.8,ok cnt=211
+49172,R,0x555,1,a5,noise,a5,ok
+49212,R,0x100,3,47d421,throttle,27.8,ok cnt=212
+49236,R,0x200,2,0129,temperature,29.7,ok
+49262,R,0x100,3,47d53c,throttle,27.8,ok cnt=213
+49271,R,0x555,1,a5,noise,a5,ok
+49312,R,0x100,3,47d61b,throttle,27.8,ok cnt=214
+49336,R,0x200,2,0128,temperature,29.6,ok
+49361,R,0x100,3,47d706,throttle,27.8,ok cnt=215
+49370,R,0x555,1,a5,noise,a5,ok
+49412,R,0x100,3,47d8bd,throttle,27.8,ok cnt=216
+49437,R,0x200,2,0127,temperature,29.5,ok
+49462,R,0x100,3,47d9a0,throttle,27.8,ok cnt=217
+49472,R,0x555,1,a5,noise,a5,ok
+49512,R,0x100,3,47da87,throttle,27.8,ok cnt=218
+49536,R,0x200,2,0126,temperature,29.4,ok
+49562,R,0x100,3,47db9a,throttle,27.8,ok cnt=219
+49571,R,0x555,1,a5,noise,a5,ok
+49612,R,0x100,3,47dcc9,throttle,27.8,ok cnt=220
+49636,R,0x200,2,0125,temperature,29.3,ok
+49661,R,0x100,3,47ddd4,throttle,27.8,ok cnt=221
+49671,R,0x555,1,a5,noise,a5,ok
+49712,R,0x100,3,47def3,throttle,27.8,ok cnt=222
+49738,R,0x200,2,0124,temperature,29.2,ok
+49763,R,0x100,3,47dfee,throttle,27.8,ok cnt=223
+49772,R,0x555,1,a5,noise,a5,ok
+49812,R,0x100,3,47e01f,throttle,27.8,ok cnt=224
+49836,R,0x200,2,0123,temperature,29.1,ok
+49862,R,0x100,3,47e102,throttle,27.8,ok cnt=225
+49870,R,0x555,1,a5,noise,a5,ok
+49911,R,0x100,3,47e225,throttle,27.8,ok cnt=226
+49936,R,0x200,2,0122,temperature,29.0,ok
+49961,R,0x100,3,47e338,throttle,27.8,ok cnt=227
+49971,R,0x555,1,a5,noise,a5,ok
+50012,R,0x100,3,47e46b,throttle,27.8,ok cnt=228
+50037,R,0x200,2,0121,temperature,28.9,ok
+50062,R,0x100,3,47e576,throttle,27.8,ok cnt=229
+50072,R,0x555,1,a5,noise,a5,ok
+50112,R,0x100,3,47e651,throttle,27.8,ok cnt=230
+50136,R,0x200,2,0120,temperature,28.8,ok
+50162,R,0x100,3,47e74c,throttle,27.8,ok cnt=231
+50170,R,0x555,1,a5,noise,a5,ok
+50211,R,0x100,3,47e8f7,throttle,27.8,ok cnt=232
+50236,R,0x200,2,011f,temperature,28.7,ok
+50261,R,0x100,3,47e9ea,throttle,27.8,ok cnt=233
+50271,R,0x555,1,a5,noise,a5,ok
+50312,R,0x100,3,47eacd,throttle,27.8,ok cnt=234
+50336,R,0x200,2,011e,temperature,28.6,ok
+50362,R,0x100,3,47ebd0,throttle,27.8,ok cnt=235
+50372,R,0x555,1,a5,noise,a5,ok
+50412,R,0x100,3,47ec83,throttle,27.8,ok cnt=236
+50436,R,0x200,2,011d,temperature,28.5,ok
+50462,R,0x100,3,47ed9e,throttle,27.8,ok cnt=237
+50471,R,0x555,1,a5,noise,a5,ok
+50511,R,0x100,3,47eeb9,throttle,27.8,ok cnt=238
+50536,R,0x200,2,011c,temperature,28.4,ok
+50561,R,0x100,3,47efa4,throttle,27.8,ok cnt=239
+50570,R,0x555,1,a5,noise,a5,ok
+50612,R,0x100,3,47f0d2,throttle,27.8,ok cnt=240
+50636,R,0x200,2,011b,temperature,28.3,ok
